@@ -1,0 +1,170 @@
+solid ball_bounce_low_poly_offset_hammer_v1
+  facet normal 0 0 -1
+    outer loop
+      vertex -0.44 -0.34 0.48
+      vertex 1 0.34 0.48
+      vertex 1 -0.34 0.48
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -0.44 -0.34 0.48
+      vertex -0.44 0.34 0.48
+      vertex 1 0.34 0.48
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -0.44 -0.34 0.96
+      vertex 1 -0.34 0.96
+      vertex 1 0.34 0.96
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -0.44 -0.34 0.96
+      vertex 1 0.34 0.96
+      vertex -0.44 0.34 0.96
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -0.44 -0.34 0.48
+      vertex 1 -0.34 0.48
+      vertex 1 -0.34 0.96
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -0.44 -0.34 0.48
+      vertex 1 -0.34 0.96
+      vertex -0.44 -0.34 0.96
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1 -0.34 0.48
+      vertex 1 0.34 0.48
+      vertex 1 0.34 0.96
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1 -0.34 0.48
+      vertex 1 0.34 0.96
+      vertex 1 -0.34 0.96
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 1 0.34 0.48
+      vertex -0.44 0.34 0.48
+      vertex -0.44 0.34 0.96
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 1 0.34 0.48
+      vertex -0.44 0.34 0.96
+      vertex 1 0.34 0.96
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -0.44 0.34 0.48
+      vertex -0.44 -0.34 0.48
+      vertex -0.44 -0.34 0.96
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -0.44 0.34 0.48
+      vertex -0.44 -0.34 0.96
+      vertex -0.44 0.34 0.96
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -0.21 -0.16 -0.98
+      vertex 0.05 0.16 -0.98
+      vertex 0.05 -0.16 -0.98
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -0.21 -0.16 -0.98
+      vertex -0.21 0.16 -0.98
+      vertex 0.05 0.16 -0.98
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -0.21 -0.16 0.46
+      vertex 0.05 -0.16 0.46
+      vertex 0.05 0.16 0.46
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -0.21 -0.16 0.46
+      vertex 0.05 0.16 0.46
+      vertex -0.21 0.16 0.46
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -0.21 -0.16 -0.98
+      vertex 0.05 -0.16 -0.98
+      vertex 0.05 -0.16 0.46
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -0.21 -0.16 -0.98
+      vertex 0.05 -0.16 0.46
+      vertex -0.21 -0.16 0.46
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 0.05 -0.16 -0.98
+      vertex 0.05 0.16 -0.98
+      vertex 0.05 0.16 0.46
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 0.05 -0.16 -0.98
+      vertex 0.05 0.16 0.46
+      vertex 0.05 -0.16 0.46
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0.05 0.16 -0.98
+      vertex -0.21 0.16 -0.98
+      vertex -0.21 0.16 0.46
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 0.05 0.16 -0.98
+      vertex -0.21 0.16 0.46
+      vertex 0.05 0.16 0.46
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -0.21 0.16 -0.98
+      vertex -0.21 -0.16 -0.98
+      vertex -0.21 -0.16 0.46
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -0.21 0.16 -0.98
+      vertex -0.21 -0.16 0.46
+      vertex -0.21 0.16 0.46
+    endloop
+  endfacet
+endsolid ball_bounce_low_poly_offset_hammer_v1

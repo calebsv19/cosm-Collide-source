@@ -1,0 +1,10 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "c0_box_v1",
+  "display_name": "C0 Box Calibration",
+  "recipe_family": "polygon_extrusion",
+  "tags": ["project_owned", "watertight", "connected", "phase39a", "convex_control"],
+  "recommended_first_material": "matte_calibration_blue",
+  "notes": "Phase 39A exact convex identity fixture.",
+  "geometry": {"thickness": 0.60, "outline": [[-1.0, -0.7], [1.0, -0.7], [1.0, 0.7], [-1.0, 0.7]]}
+}

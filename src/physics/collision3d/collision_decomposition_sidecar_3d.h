@@ -1,0 +1,6 @@
+#ifndef BALL_COLLISION_DECOMPOSITION_SIDECAR_3D_H
+#define BALL_COLLISION_DECOMPOSITION_SIDECAR_3D_H
+#include "physics/collision3d/collision_convex_decompose_3d.h"
+bool ball_collision_decomposition_sidecar_3d_write(const BallCollisionConvexDecomposition3D*decomposition,const char*path);
+bool ball_collision_decomposition_sidecar_3d_read(const char*path,BallCollisionConvexDecomposition3D*out);
+#endif

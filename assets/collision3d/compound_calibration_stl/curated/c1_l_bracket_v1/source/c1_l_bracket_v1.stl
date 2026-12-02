@@ -1,0 +1,142 @@
+solid c1_l_bracket_v1
+  facet normal 0 -0 -1
+    outer loop
+      vertex 1 -0.35 -0.3
+      vertex 1 -1 -0.3
+      vertex -1 -1 -0.3
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -1 -1 0.3
+      vertex 1 -1 0.3
+      vertex 1 -0.35 0.3
+    endloop
+  endfacet
+  facet normal 0 -0 -1
+    outer loop
+      vertex -0.35 -0.35 -0.3
+      vertex 1 -0.35 -0.3
+      vertex -1 -1 -0.3
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -1 -1 0.3
+      vertex 1 -0.35 0.3
+      vertex -0.35 -0.35 0.3
+    endloop
+  endfacet
+  facet normal -0 0 -1
+    outer loop
+      vertex -0.35 -0.35 -0.3
+      vertex -1 -1 -0.3
+      vertex -1 1 -0.3
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -1 1 0.3
+      vertex -1 -1 0.3
+      vertex -0.35 -0.35 0.3
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -1 1 -0.3
+      vertex -0.35 1 -0.3
+      vertex -0.35 -0.35 -0.3
+    endloop
+  endfacet
+  facet normal 0 -0 1
+    outer loop
+      vertex -0.35 -0.35 0.3
+      vertex -0.35 1 0.3
+      vertex -1 1 0.3
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -1 -1 -0.3
+      vertex 1 -1 -0.3
+      vertex 1 -1 0.3
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -1 -1 -0.3
+      vertex 1 -1 0.3
+      vertex -1 -1 0.3
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1 -1 -0.3
+      vertex 1 -0.35 -0.3
+      vertex 1 -0.35 0.3
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1 -1 -0.3
+      vertex 1 -0.35 0.3
+      vertex 1 -1 0.3
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 1 -0.35 -0.3
+      vertex -0.35 -0.35 -0.3
+      vertex -0.35 -0.35 0.3
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 1 -0.35 -0.3
+      vertex -0.35 -0.35 0.3
+      vertex 1 -0.35 0.3
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex -0.35 -0.35 -0.3
+      vertex -0.35 1 -0.3
+      vertex -0.35 1 0.3
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex -0.35 -0.35 -0.3
+      vertex -0.35 1 0.3
+      vertex -0.35 -0.35 0.3
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -0.35 1 -0.3
+      vertex -1 1 -0.3
+      vertex -1 1 0.3
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex -0.35 1 -0.3
+      vertex -1 1 0.3
+      vertex -0.35 1 0.3
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -1 1 -0.3
+      vertex -1 -1 -0.3
+      vertex -1 -1 0.3
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -1 1 -0.3
+      vertex -1 -1 0.3
+      vertex -1 1 0.3
+    endloop
+  endfacet
+endsolid c1_l_bracket_v1

@@ -1,0 +1,287 @@
+ball_collision_representation_artifact_v1
+manifest_sha256 209481c245f42b06275eb1160a35d34fd4523abc26b22a8a1428c3a21e4dd3e9
+calibration C5
+source c5_open_end_wrench_v1 b6cd529603bec16accd3013705475f4f074f89d40ce63bee41864101667eafe2
+role authored_reference
+status accepted
+capabilities 31
+identity de64e93536b1e670 a5e321c5e1846176 57d10e8da1b8dd11
+hashes 8a6f550a5bc196bd f47d4ee50563c655
+compound c5_open_end_wrench_v1_authored_reference 18
+source_mass 0x1.531550ca1ceefp-4 0x1p+0 0x1.828c51ef92c0dp+3 0x1.531550ca1ceefp-4
+source_com -0x1.31b99276ef53fp-7 -0x1.828c51ef92c0dp-60 -0x1.828c51ef92c0dp-59
+source_inertia 0x1.229903e2ecaa4p-6 0x1.305648851816ap-62 0x1.23b6ded5db516p-58 0x1.305648851816ap-62 0x1.4c6e229acd07fp-2 0x1.828c51ef92c0ep-66 0x1.23b6ded5db516p-58 0x1.828c51ef92c0ep-66 0x1.3ea30d83cd9ddp-2
+frame_center -0x1.31b99276ef53fp-7 -0x1.828c51ef92c0dp-60 -0x1.828c51ef92c0dp-59
+frame_matrix 0x1p+0 0x0p+0 -0x0p+0 0x0p+0 0x0p+0 -0x1p+0 0x0p+0 0x1p+0 -0x0p+0
+frame_moments 0x1.229903e2ecaa4p-6 0x1.3ea30d83cd9ddp-2 0x1.4c6e229acd07fp-2
+part c5_open_end_wrench_v1_reference_region_00 c5_open_end_wrench_v1_reference_region_00 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.e666666666666p-1 -0x1.47ae147ae147bp-4 -0x0p+0
+v -0x1.e666666666666p-1 0x1.47ae147ae147bp-4 -0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 0x1.eb851eb851eb8p-4
+f 0 1 4
+f 0 2 3
+f 0 3 5
+f 0 4 2
+f 0 5 1
+f 1 5 4
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_01 c5_open_end_wrench_v1_reference_region_01 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 0x1.eb851eb851eb8p-4
+v -0x1.8p-1 -0x1.47ae147ae147bp-4 0x1.999999999999ap-3
+v -0x1.8p-1 0x1.47ae147ae147bp-4 0x1.999999999999ap-3
+f 0 1 2
+f 0 2 5
+f 0 4 1
+f 0 5 4
+f 1 3 2
+f 1 4 5
+f 1 5 3
+f 2 3 5
+part c5_open_end_wrench_v1_reference_region_02 c5_open_end_wrench_v1_reference_region_02 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.8p-1 -0x1.47ae147ae147bp-4 0x1.999999999999ap-3
+v -0x1.8p-1 0x1.47ae147ae147bp-4 0x1.999999999999ap-3
+v -0x1.199999999999ap-1 -0x1.47ae147ae147bp-4 0x1.70a3d70a3d70ap-3
+v -0x1.199999999999ap-1 0x1.47ae147ae147bp-4 0x1.70a3d70a3d70ap-3
+f 0 1 5
+f 0 2 1
+f 0 4 2
+f 0 5 4
+f 1 2 3
+f 1 3 5
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_03 c5_open_end_wrench_v1_reference_region_03 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.199999999999ap-1 -0x1.47ae147ae147bp-4 0x1.70a3d70a3d70ap-3
+v -0x1.199999999999ap-1 0x1.47ae147ae147bp-4 0x1.70a3d70a3d70ap-3
+v -0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v -0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+f 0 1 5
+f 0 2 1
+f 0 4 2
+f 0 5 4
+f 1 2 3
+f 1 3 5
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_04 c5_open_end_wrench_v1_reference_region_04 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v -0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+f 0 1 5
+f 0 2 3
+f 0 3 1
+f 0 4 2
+f 0 5 4
+f 1 3 5
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_05 c5_open_end_wrench_v1_reference_region_05 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v 0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.199999999999ap-1 -0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-3
+v 0x1.199999999999ap-1 0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-3
+v 0x1.70a3d70a3d70ap-1 -0x1.47ae147ae147bp-4 0x1.5c28f5c28f5c3p-2
+v 0x1.70a3d70a3d70ap-1 0x1.47ae147ae147bp-4 0x1.5c28f5c28f5c3p-2
+f 0 1 5
+f 0 2 1
+f 0 4 2
+f 0 5 4
+f 1 2 3
+f 1 3 5
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_06 c5_open_end_wrench_v1_reference_region_06 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v 0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.70a3d70a3d70ap-1 -0x1.47ae147ae147bp-4 0x1.5c28f5c28f5c3p-2
+v 0x1.70a3d70a3d70ap-1 0x1.47ae147ae147bp-4 0x1.5c28f5c28f5c3p-2
+v 0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 0x1.3333333333333p-2
+v 0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 0x1.3333333333333p-2
+f 0 1 5
+f 0 2 1
+f 0 4 2
+f 0 5 4
+f 1 2 3
+f 1 3 5
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_07 c5_open_end_wrench_v1_reference_region_07 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v 0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 0x1.999999999999ap-5
+v 0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 0x1.3333333333333p-2
+v 0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 0x1.3333333333333p-2
+f 0 1 3
+f 0 2 4
+f 0 3 2
+f 0 4 5
+f 0 5 1
+f 1 5 3
+f 2 3 5
+f 2 5 4
+part c5_open_end_wrench_v1_reference_region_08 c5_open_end_wrench_v1_reference_region_08 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v 0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 0x1.c28f5c28f5c29p-4
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 0x1.999999999999ap-5
+f 0 1 5
+f 0 2 1
+f 0 4 2
+f 0 5 4
+f 1 2 3
+f 1 3 5
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_09 c5_open_end_wrench_v1_reference_region_09 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v 0x1.1eb851eb851ecp-1 -0x1.47ae147ae147bp-4 -0x0p+0
+v 0x1.1eb851eb851ecp-1 0x1.47ae147ae147bp-4 -0x0p+0
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 0x1.999999999999ap-5
+f 0 1 2
+f 0 2 4
+f 0 4 5
+f 0 5 1
+f 1 3 2
+f 1 5 3
+f 2 3 5
+f 2 5 4
+part c5_open_end_wrench_v1_reference_region_10 c5_open_end_wrench_v1_reference_region_10 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v 0x1.1eb851eb851ecp-1 -0x1.47ae147ae147bp-4 -0x0p+0
+v 0x1.1eb851eb851ecp-1 0x1.47ae147ae147bp-4 -0x0p+0
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+f 0 1 5
+f 0 2 1
+f 0 4 2
+f 0 5 4
+f 1 2 3
+f 1 3 5
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_11 c5_open_end_wrench_v1_reference_region_11 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+v 0x1.70a3d70a3d70ap-1 -0x1.47ae147ae147bp-4 -0x1.5c28f5c28f5c3p-2
+v 0x1.70a3d70a3d70ap-1 0x1.47ae147ae147bp-4 -0x1.5c28f5c28f5c3p-2
+v 0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.3333333333333p-2
+v 0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.3333333333333p-2
+f 0 1 2
+f 0 2 4
+f 0 4 5
+f 0 5 1
+f 1 3 2
+f 1 5 3
+f 2 3 5
+f 2 5 4
+part c5_open_end_wrench_v1_reference_region_12 c5_open_end_wrench_v1_reference_region_12 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v 0x1.199999999999ap-1 -0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-3
+v 0x1.199999999999ap-1 0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-3
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+v 0x1.70a3d70a3d70ap-1 -0x1.47ae147ae147bp-4 -0x1.5c28f5c28f5c3p-2
+v 0x1.70a3d70a3d70ap-1 0x1.47ae147ae147bp-4 -0x1.5c28f5c28f5c3p-2
+f 0 1 5
+f 0 2 3
+f 0 3 1
+f 0 4 2
+f 0 5 4
+f 1 3 5
+f 2 4 5
+f 2 5 3
+part c5_open_end_wrench_v1_reference_region_13 c5_open_end_wrench_v1_reference_region_13 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v 0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v 0x1.199999999999ap-1 -0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-3
+v 0x1.199999999999ap-1 0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-3
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+f 0 1 3
+f 0 2 4
+f 0 3 2
+f 0 4 5
+f 0 5 1
+f 1 5 3
+f 2 3 5
+f 2 5 4
+part c5_open_end_wrench_v1_reference_region_14 c5_open_end_wrench_v1_reference_region_14 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v -0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v 0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+f 0 1 2
+f 0 2 4
+f 0 4 5
+f 0 5 1
+f 1 3 2
+f 1 5 3
+f 2 3 5
+f 2 5 4
+part c5_open_end_wrench_v1_reference_region_15 c5_open_end_wrench_v1_reference_region_15 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v -0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v 0x1.5c28f5c28f5c3p-1 -0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+v 0x1.5c28f5c28f5c3p-1 0x1.47ae147ae147bp-4 -0x1.999999999999ap-5
+f 0 1 2
+f 0 2 4
+f 0 4 5
+f 0 5 1
+f 1 3 2
+f 1 5 3
+f 2 3 5
+f 2 5 4
+part c5_open_end_wrench_v1_reference_region_16 c5_open_end_wrench_v1_reference_region_16 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.199999999999ap-1 -0x1.47ae147ae147bp-4 -0x1.70a3d70a3d70ap-3
+v -0x1.199999999999ap-1 0x1.47ae147ae147bp-4 -0x1.70a3d70a3d70ap-3
+v -0x1.ccccccccccccdp-2 -0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+v -0x1.ccccccccccccdp-2 0x1.47ae147ae147bp-4 -0x1.c28f5c28f5c29p-4
+f 0 1 2
+f 0 2 4
+f 0 4 5
+f 0 5 1
+f 1 3 2
+f 1 5 3
+f 2 3 5
+f 2 5 4
+part c5_open_end_wrench_v1_reference_region_17 c5_open_end_wrench_v1_reference_region_17 6 8 0x1.31b99276ef53fp-7 0x1.828c51ef92c0dp-59 -0x1.828c51ef92c0dp-60 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1.ccccccccccccdp-1 -0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.ccccccccccccdp-1 0x1.47ae147ae147bp-4 -0x1.eb851eb851eb8p-4
+v -0x1.8p-1 -0x1.47ae147ae147bp-4 -0x1.999999999999ap-3
+v -0x1.8p-1 0x1.47ae147ae147bp-4 -0x1.999999999999ap-3
+v -0x1.199999999999ap-1 -0x1.47ae147ae147bp-4 -0x1.70a3d70a3d70ap-3
+v -0x1.199999999999ap-1 0x1.47ae147ae147bp-4 -0x1.70a3d70a3d70ap-3
+f 0 1 2
+f 0 2 4
+f 0 4 5
+f 0 5 1
+f 1 3 2
+f 1 5 3
+f 2 3 5
+f 2 5 4
+end

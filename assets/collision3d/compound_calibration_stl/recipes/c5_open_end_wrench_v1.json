@@ -1,0 +1,10 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "c5_open_end_wrench_v1",
+  "display_name": "C5 Open-End Wrench Calibration",
+  "recipe_family": "polygon_extrusion",
+  "tags": ["project_owned", "watertight", "connected", "phase39a", "ceiling_case", "open_end_wrench"],
+  "recommended_first_material": "matte_steel",
+  "notes": "Phase 39A immutable copy of the Phase 38 project-owned wrench outline, with an independent exact 18-prism reference.",
+  "geometry": {"thickness": 0.16, "outline": [[-0.95, 0.0], [-0.90, -0.12], [-0.75, -0.20], [-0.55, -0.18], [-0.45, -0.11], [0.45, -0.11], [0.55, -0.22], [0.72, -0.34], [0.90, -0.30], [0.68, -0.05], [0.56, 0.0], [0.68, 0.05], [0.90, 0.30], [0.72, 0.34], [0.55, 0.22], [0.45, 0.11], [-0.45, 0.11], [-0.55, 0.18], [-0.75, 0.20], [-0.90, 0.12]]}
+}

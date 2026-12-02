@@ -1,0 +1,17 @@
+ball_collision_decomposition_v1
+meta ball_bounce_low_poly_faceted_boulder_v1 18 16 0x1.47ae147ae147bp-4 1 0 1 0x1.51f282b0909dbp-2 0x1.51f282b0909dbp-2 0x0p+0 16633493262193654311 7819719237668477527
+part part_0000 ball_bounce_low_poly_faceted_boulder_v1 6 8 0x0p+0 0x0p+0 0x0p+0 0x1p+0 0x0p+0 0x0p+0 0x0p+0
+v 0x0p+0 0x1.6666666666666p-1 -0x0p+0
+v 0x1.5c28f5c28f5c3p-1 0x0p+0 -0x0p+0
+v 0x0p+0 0x0p+0 -0x1.0a3d70a3d70a4p-1
+v -0x1.5c28f5c28f5c3p-1 0x0p+0 -0x0p+0
+v 0x0p+0 0x0p+0 0x1.0a3d70a3d70a4p-1
+v 0x0p+0 -0x1.6666666666666p-1 -0x0p+0
+f 0 1 2
+f 0 2 3
+f 0 3 4
+f 0 4 1
+f 5 2 1
+f 5 3 2
+f 5 4 3
+f 5 1 4

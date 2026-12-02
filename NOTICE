@@ -1,0 +1,22 @@
+Cosm Collide
+Copyright (c) 2026 Caleb S. V.
+
+Collide's first-party source and project-owned demonstration geometry are
+distributed under the Apache License, Version 2.0. See LICENSE. The 27
+selected shared build inputs have their own LICENSE, NOTICE, and file
+manifest under third_party/shared-overlay.
+
+The source build uses the separately retrieved public fabriC and Cosm Struct
+pins in SOURCE.json. Their upstream license and notice files are included
+under third_party/notices. The selected fabriC inputs include cJSON,
+copyright (c) 2009–2017 Dave Gamble and contributors, under the MIT License,
+and Lato and Montserrat fonts under the SIL Open Font License, Version 1.1.
+
+The compatibility header under third_party/fisics-headers is from the
+pinned public fisiCs revision and retains its upstream Apache-2.0 license.
+
+The modified V-HACD header under third_party/vhacd is distributed under
+its upstream BSD 3-Clause terms. See its LICENSE and UPSTREAM.md.
+
+SDL2, SDL2_ttf, Vulkan, MoltenVK and the Khronos validation layer are
+separately installed under their respective upstream terms.

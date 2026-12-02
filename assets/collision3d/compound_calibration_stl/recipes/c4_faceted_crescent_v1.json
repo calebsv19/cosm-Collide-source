@@ -1,0 +1,10 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "c4_faceted_crescent_v1",
+  "display_name": "C4 Faceted Crescent Calibration",
+  "recipe_family": "polygon_extrusion",
+  "tags": ["project_owned", "watertight", "connected", "phase39a", "cavity", "faceted"],
+  "recommended_first_material": "matte_calibration_blue",
+  "notes": "Phase 39A connected nine-wedge crescent; unlike the legacy disconnected rocker corpus asset.",
+  "geometry": {"thickness": 0.58, "outline": [[-0.4592, -1.1087], [0.0523, -1.1989], [0.5541, -1.0644], [0.9520, -0.7305], [1.1715, -0.2597], [1.1715, 0.2597], [0.9520, 0.7305], [0.5541, 1.0644], [0.0523, 1.1989], [-0.4592, 1.1087], [-0.2487, 0.6005], [0.0284, 0.6494], [0.3001, 0.5766], [0.5157, 0.3957], [0.6346, 0.1407], [0.6346, -0.1407], [0.5157, -0.3957], [0.3001, -0.5766], [0.0284, -0.6494], [-0.2487, -0.6005]]}
+}

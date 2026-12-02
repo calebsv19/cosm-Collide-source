@@ -1,0 +1,84 @@
+{
+  "schema": "ball_collision_representation_manifest_v1",
+  "fixture_order": ["C0","C1","C2","C3","C4","C5"],
+  "representations": [
+    {
+      "calibration_id": "C0", "source_asset_id": "c0_box_v1", "source_stl": "assets/collision3d/compound_calibration_stl/curated/c0_box_v1/source/c0_box_v1.stl", "source_sha256": "ee123beedda982fd08995e31c138eeae1cef1ac34ad29aefd5351e10f90f7501", "status": "accepted",
+      "capabilities": {"common_source_body": true, "semantic_regions": true, "cavity_probes": false, "silhouettes": true, "dynamic_compound": true},
+      "source_body": {"volume_m3": 1.6799999999999995, "center_m": [0,4.1302939904209708e-18,-2.0651469952104854e-18], "principal_moments_m2": [0.19333333333333338,0.36333333333333351,0.49666666666666687], "principal_to_source": [[1,0,-0],[0,0,-1],[0,1,-0]]},
+      "thresholds": {"gap_ratio_max": 0, "fill_ratio_max": 0.002, "overlap_ratio_max": 0, "silhouette_mismatch_max": 0.002, "surface_tolerance_relative": 0.002, "triangle_coverage_min": 1, "triangle_ambiguous_max": 0},
+      "semantic_regions": ["c0_box_v1_reference_region_00"],
+      "compiler_children_provenance": ["c0_box_v1_compiler_child_00"],
+      "roles": {
+        "authored_reference": {"children": 1, "geometry_hash": "72a3fd1c31915523", "gap_ratio": 0, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_hash": "52c9ef4c3b19ef27"},
+        "compiler_output": {"children": 1, "source_hash": "72a3fd1c31915523", "settings_hash": "c039a00000000001", "output_hash": "72a3fd1c31915523", "gap_ratio": 0, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_mismatch_ratio": 0, "cavity_probe_clear": false, "triangle_coverage_ratio": 1, "triangle_ambiguous_ratio": 0, "surface_plane_error_m": 1.1102230246251565e-16, "silhouette_hash": "52c9ef4c3b19ef27"},
+        "single_hull_control": {"children": 1, "geometry_hash": "72a3fd1c31915523", "gap_ratio": 0, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_mismatch_ratio": 0, "cavity_probe_clear": false, "silhouette_hash": "52c9ef4c3b19ef27"}
+      }
+    },
+    {
+      "calibration_id": "C1", "source_asset_id": "c1_l_bracket_v1", "source_stl": "assets/collision3d/compound_calibration_stl/curated/c1_l_bracket_v1/source/c1_l_bracket_v1.stl", "source_sha256": "1be7be9153ecce8d681dff00dd320b22bb316f75d5defb660c2984381d2867d9", "status": "accepted",
+      "capabilities": {"common_source_body": true, "semantic_regions": true, "cavity_probes": true, "silhouettes": true, "dynamic_compound": true},
+      "source_body": {"volume_m3": 1.3064999999999993, "center_m": [-0.27201492537313438,0,0.27201492537313438], "principal_moments_m2": [0.19041439258929244,0.51520833333333349,0.64562272592262593], "principal_to_source": [[0.70710678118654757,-0.70710678118654746,-0],[0,0,-1],[0.70710678118654746,0.70710678118654757,-0]]},
+      "thresholds": {"gap_ratio_max": 0.029999999999999999, "fill_ratio_max": 0.059999999999999998, "overlap_ratio_max": 0.02, "silhouette_mismatch_max": 0.040000000000000001, "surface_tolerance_relative": 0.002, "triangle_coverage_min": 1, "triangle_ambiguous_max": 0.050000000000000003},
+      "semantic_regions": ["c1_l_bracket_v1_reference_region_00", "c1_l_bracket_v1_reference_region_01"],
+      "compiler_children_provenance": ["c1_l_bracket_v1_compiler_child_00", "c1_l_bracket_v1_compiler_child_01", "c1_l_bracket_v1_compiler_child_02", "c1_l_bracket_v1_compiler_child_03", "c1_l_bracket_v1_compiler_child_04", "c1_l_bracket_v1_compiler_child_05", "c1_l_bracket_v1_compiler_child_06", "c1_l_bracket_v1_compiler_child_07", "c1_l_bracket_v1_compiler_child_08", "c1_l_bracket_v1_compiler_child_09"],
+      "roles": {
+        "authored_reference": {"children": 2, "geometry_hash": "98a089cbe316f4c5", "gap_ratio": 0, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_hash": "c6ffa3f13c9b1862"},
+        "compiler_output": {"children": 10, "source_hash": "343d9312cf72a9db", "settings_hash": "a5e321c5e1846176", "output_hash": "50dc5276a1061250", "gap_ratio": 0.021897810218978103, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_mismatch_ratio": 0.0087890625, "cavity_probe_clear": true, "triangle_coverage_ratio": 1, "triangle_ambiguous_ratio": 0, "surface_plane_error_m": 4.4408920985006262e-16, "silhouette_hash": "42ac8eb931fbda91"},
+        "single_hull_control": {"children": 1, "geometry_hash": "93456fb870a51282", "gap_ratio": 0, "fill_ratio": 0.26916802610114193, "overlap_ratio": 0, "silhouette_mismatch_ratio": 0.1611328125, "cavity_probe_clear": true, "silhouette_hash": "57983e75ee8e2e3f"}
+      }
+    },
+    {
+      "calibration_id": "C2", "source_asset_id": "c2_u_channel_v1", "source_stl": "assets/collision3d/compound_calibration_stl/curated/c2_u_channel_v1/source/c2_u_channel_v1.stl", "source_sha256": "0da0eacd10e7197c77923c29bcb6fcb0325616e9c21f7f18e2523a7440057aac", "status": "accepted",
+      "capabilities": {"common_source_body": true, "semantic_regions": true, "cavity_probes": true, "silhouettes": true, "dynamic_compound": true},
+      "source_body": {"volume_m3": 1.6799999999999999, "center_m": [-1.3216940769347102e-16,2.0651469952104846e-18,0.13999999999999999], "principal_moments_m2": [0.49856666666666655,0.84083333333333299,1.2577333333333329], "principal_to_source": [[1,0,-0],[0,0,-1],[0,1,-0]]},
+      "thresholds": {"gap_ratio_max": 0.029999999999999999, "fill_ratio_max": 0.059999999999999998, "overlap_ratio_max": 0.02, "silhouette_mismatch_max": 0.040000000000000001, "surface_tolerance_relative": 0.002, "triangle_coverage_min": 1, "triangle_ambiguous_max": 0.050000000000000003},
+      "semantic_regions": ["c2_u_channel_v1_reference_region_00", "c2_u_channel_v1_reference_region_01", "c2_u_channel_v1_reference_region_02"],
+      "compiler_children_provenance": ["c2_u_channel_v1_compiler_child_00", "c2_u_channel_v1_compiler_child_01", "c2_u_channel_v1_compiler_child_02", "c2_u_channel_v1_compiler_child_03", "c2_u_channel_v1_compiler_child_04", "c2_u_channel_v1_compiler_child_05", "c2_u_channel_v1_compiler_child_06", "c2_u_channel_v1_compiler_child_07", "c2_u_channel_v1_compiler_child_08", "c2_u_channel_v1_compiler_child_09", "c2_u_channel_v1_compiler_child_10", "c2_u_channel_v1_compiler_child_11"],
+      "roles": {
+        "authored_reference": {"children": 3, "geometry_hash": "4eab5b20b0fc338f", "gap_ratio": 0, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_hash": "e7c03a0e5c31817f"},
+        "compiler_output": {"children": 12, "source_hash": "e9c7c9304418c57f", "settings_hash": "a5e321c5e1846176", "output_hash": "d63d4c06c475c240", "gap_ratio": 0.0016823687752355316, "fill_ratio": 0.0012812299807815502, "overlap_ratio": 0.00086805555555555551, "silhouette_mismatch_ratio": 0.0014105902777777778, "cavity_probe_clear": true, "triangle_coverage_ratio": 1, "triangle_ambiguous_ratio": 0, "surface_plane_error_m": 3.8857805861880479e-16, "silhouette_hash": "c7ab54dc36ddb1ca"},
+        "single_hull_control": {"children": 1, "geometry_hash": "6e83c4525040aad3", "gap_ratio": 0, "fill_ratio": 0.60089686098654704, "overlap_ratio": 0, "silhouette_mismatch_ratio": 0.40711805555555558, "cavity_probe_clear": false, "silhouette_hash": "52c9ef4c3b19ef27"}
+      }
+    },
+    {
+      "calibration_id": "C3", "source_asset_id": "c3_stepped_cross_v1", "source_stl": "assets/collision3d/compound_calibration_stl/curated/c3_stepped_cross_v1/source/c3_stepped_cross_v1.stl", "source_sha256": "d55fc796f8a94c9c25d13cfd83e77039556f96f9b1ee39e598dcdcea314f6ddf", "status": "accepted",
+      "capabilities": {"common_source_body": true, "semantic_regions": true, "cavity_probes": true, "silhouettes": true, "dynamic_compound": true},
+      "source_body": {"volume_m3": 2.0480000000000005, "center_m": [5.4210108624275209e-17,-3.3881317890172006e-18,2.4563955470374704e-17], "principal_moments_m2": [0.34346666666666631,0.3434666666666667,0.61866666666666636], "principal_to_source": [[1,0,-0],[0,0,-1],[0,1,-0]]},
+      "thresholds": {"gap_ratio_max": 0.035000000000000003, "fill_ratio_max": 0.070000000000000007, "overlap_ratio_max": 0.025000000000000001, "silhouette_mismatch_max": 0.050000000000000003, "surface_tolerance_relative": 0.0030000000000000001, "triangle_coverage_min": 0.97999999999999998, "triangle_ambiguous_max": 0.25},
+      "semantic_regions": ["c3_stepped_cross_v1_reference_region_00", "c3_stepped_cross_v1_reference_region_01", "c3_stepped_cross_v1_reference_region_02", "c3_stepped_cross_v1_reference_region_03", "c3_stepped_cross_v1_reference_region_04"],
+      "compiler_children_provenance": ["c3_stepped_cross_v1_compiler_child_00", "c3_stepped_cross_v1_compiler_child_01", "c3_stepped_cross_v1_compiler_child_02", "c3_stepped_cross_v1_compiler_child_03", "c3_stepped_cross_v1_compiler_child_04", "c3_stepped_cross_v1_compiler_child_05", "c3_stepped_cross_v1_compiler_child_06", "c3_stepped_cross_v1_compiler_child_07", "c3_stepped_cross_v1_compiler_child_08", "c3_stepped_cross_v1_compiler_child_09", "c3_stepped_cross_v1_compiler_child_10", "c3_stepped_cross_v1_compiler_child_11"],
+      "roles": {
+        "authored_reference": {"children": 5, "geometry_hash": "9ab6a4ab307d664a", "gap_ratio": 0, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_hash": "f49e69e109cca1d3"},
+        "compiler_output": {"children": 12, "source_hash": "916cc482cc0b2809", "settings_hash": "a5e321c5e1846176", "output_hash": "dfa75c254591c7bf", "gap_ratio": 0, "fill_ratio": 0.011279585798816568, "overlap_ratio": 0.00010850694444444444, "silhouette_mismatch_ratio": 0.006618923611111111, "cavity_probe_clear": true, "triangle_coverage_ratio": 1, "triangle_ambiguous_ratio": 0.22727272727272727, "surface_plane_error_m": 0.0014081484273356028, "silhouette_hash": "e4860205dfc27c6c"},
+        "single_hull_control": {"children": 1, "geometry_hash": "c8b8b1c994697028", "gap_ratio": 0, "fill_ratio": 0.27958579881656803, "overlap_ratio": 0, "silhouette_mismatch_ratio": 0.1640625, "cavity_probe_clear": true, "silhouette_hash": "2990ffb3bd251d2b"}
+      }
+    },
+    {
+      "calibration_id": "C4", "source_asset_id": "c4_faceted_crescent_v1", "source_stl": "assets/collision3d/compound_calibration_stl/curated/c4_faceted_crescent_v1/source/c4_faceted_crescent_v1.stl", "source_sha256": "02926dcf9a984f1705117772e35ac6c83f1e231e751d265a5592b04ad00b1383", "status": "accepted",
+      "capabilities": {"common_source_body": true, "semantic_regions": true, "cavity_probes": true, "silhouettes": true, "dynamic_compound": true},
+      "source_body": {"volume_m3": 1.1222750715999994, "center_m": [0.44089925858353196,1.5457204030235257e-18,3.0914408060470513e-18], "principal_moments_m2": [0.20353080434121562,0.56030869903696279,0.7077728367115117], "principal_to_source": [[0,1,0],[0,0,1],[1,0,0]]},
+      "thresholds": {"gap_ratio_max": 0.050000000000000003, "fill_ratio_max": 0.080000000000000002, "overlap_ratio_max": 0.029999999999999999, "silhouette_mismatch_max": 0.059999999999999998, "surface_tolerance_relative": 0.0040000000000000001, "triangle_coverage_min": 0.84999999999999998, "triangle_ambiguous_max": 0.20000000000000001},
+      "semantic_regions": ["c4_faceted_crescent_v1_reference_region_00", "c4_faceted_crescent_v1_reference_region_01", "c4_faceted_crescent_v1_reference_region_02", "c4_faceted_crescent_v1_reference_region_03", "c4_faceted_crescent_v1_reference_region_04", "c4_faceted_crescent_v1_reference_region_05", "c4_faceted_crescent_v1_reference_region_06", "c4_faceted_crescent_v1_reference_region_07", "c4_faceted_crescent_v1_reference_region_08"],
+      "compiler_children_provenance": ["c4_faceted_crescent_v1_compiler_child_00", "c4_faceted_crescent_v1_compiler_child_01", "c4_faceted_crescent_v1_compiler_child_02", "c4_faceted_crescent_v1_compiler_child_03", "c4_faceted_crescent_v1_compiler_child_04", "c4_faceted_crescent_v1_compiler_child_05", "c4_faceted_crescent_v1_compiler_child_06", "c4_faceted_crescent_v1_compiler_child_07", "c4_faceted_crescent_v1_compiler_child_08", "c4_faceted_crescent_v1_compiler_child_09", "c4_faceted_crescent_v1_compiler_child_10", "c4_faceted_crescent_v1_compiler_child_11"],
+      "roles": {
+        "authored_reference": {"children": 9, "geometry_hash": "66e09896c84b9019", "gap_ratio": 0, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_hash": "32ae3e9cb8f1e883"},
+        "compiler_output": {"children": 12, "source_hash": "a24dd34f02a08547", "settings_hash": "a5e321c5e1846176", "output_hash": "e6d9ff139e3fc570", "gap_ratio": 0.013321492007104795, "fill_ratio": 0.0097636176772867428, "overlap_ratio": 0.0079210069444444441, "silhouette_mismatch_ratio": 0.011067708333333334, "cavity_probe_clear": true, "triangle_coverage_ratio": 0.88157894736842102, "triangle_ambiguous_ratio": 0.092105263157894732, "surface_plane_error_m": 0.033094737015245027, "silhouette_hash": "8164c13b8e2d227f"},
+        "single_hull_control": {"children": 1, "geometry_hash": "41a7d7acc159f2d5", "gap_ratio": 0, "fill_ratio": 0.38883179170948956, "overlap_ratio": 0, "silhouette_mismatch_ratio": 0.2463107638888889, "cavity_probe_clear": false, "silhouette_hash": "f80525bdc54324eb"}
+      }
+    },
+    {
+      "calibration_id": "C5", "source_asset_id": "c5_open_end_wrench_v1", "source_stl": "assets/collision3d/compound_calibration_stl/curated/c5_open_end_wrench_v1/source/c5_open_end_wrench_v1.stl", "source_sha256": "b6cd529603bec16accd3013705475f4f074f89d40ce63bee41864101667eafe2", "status": "accepted",
+      "capabilities": {"common_source_body": true, "semantic_regions": true, "cavity_probes": true, "silhouettes": true, "dynamic_compound": true},
+      "source_body": {"volume_m3": 0.082783999999999955, "center_m": [-0.009329983249581118,-1.309675991116043e-18,-2.619351982232086e-18], "principal_moments_m2": [0.017736676974616686,0.31116887204134774,0.32463888234929777], "principal_to_source": [[1,0,-0],[0,0,-1],[0,1,-0]]},
+      "thresholds": {"gap_ratio_max": 0.059999999999999998, "fill_ratio_max": 0.10000000000000001, "overlap_ratio_max": 0.040000000000000001, "silhouette_mismatch_max": 0.080000000000000002, "surface_tolerance_relative": 0.0060000000000000001, "triangle_coverage_min": 0.80000000000000004, "triangle_ambiguous_max": 0.14999999999999999},
+      "semantic_regions": ["c5_open_end_wrench_v1_reference_region_00", "c5_open_end_wrench_v1_reference_region_01", "c5_open_end_wrench_v1_reference_region_02", "c5_open_end_wrench_v1_reference_region_03", "c5_open_end_wrench_v1_reference_region_04", "c5_open_end_wrench_v1_reference_region_05", "c5_open_end_wrench_v1_reference_region_06", "c5_open_end_wrench_v1_reference_region_07", "c5_open_end_wrench_v1_reference_region_08", "c5_open_end_wrench_v1_reference_region_09", "c5_open_end_wrench_v1_reference_region_10", "c5_open_end_wrench_v1_reference_region_11", "c5_open_end_wrench_v1_reference_region_12", "c5_open_end_wrench_v1_reference_region_13", "c5_open_end_wrench_v1_reference_region_14", "c5_open_end_wrench_v1_reference_region_15", "c5_open_end_wrench_v1_reference_region_16", "c5_open_end_wrench_v1_reference_region_17"],
+      "compiler_children_provenance": ["c5_open_end_wrench_v1_compiler_child_00", "c5_open_end_wrench_v1_compiler_child_01", "c5_open_end_wrench_v1_compiler_child_02", "c5_open_end_wrench_v1_compiler_child_03", "c5_open_end_wrench_v1_compiler_child_04", "c5_open_end_wrench_v1_compiler_child_05", "c5_open_end_wrench_v1_compiler_child_06", "c5_open_end_wrench_v1_compiler_child_07", "c5_open_end_wrench_v1_compiler_child_08", "c5_open_end_wrench_v1_compiler_child_09", "c5_open_end_wrench_v1_compiler_child_10", "c5_open_end_wrench_v1_compiler_child_11"],
+      "roles": {
+        "authored_reference": {"children": 18, "geometry_hash": "8a6f550a5bc196bd", "gap_ratio": 0, "fill_ratio": 0, "overlap_ratio": 0, "silhouette_hash": "f96aa4ef35d1fa47"},
+        "compiler_output": {"children": 12, "source_hash": "de64e93536b1e670", "settings_hash": "a5e321c5e1846176", "output_hash": "57d10e8da1b8dd11", "gap_ratio": 0.042086330935251798, "fill_ratio": 0.025637041640770665, "overlap_ratio": 0.0049913194444444441, "silhouette_mismatch_ratio": 0.030598958333333332, "cavity_probe_clear": true, "triangle_coverage_ratio": 0.93421052631578949, "triangle_ambiguous_ratio": 0.078947368421052627, "surface_plane_error_m": 0.033173076923076916, "silhouette_hash": "63fe6d98fd6fa0bd"},
+        "single_hull_control": {"children": 1, "geometry_hash": "055bf0c4e2cdd4ef", "gap_ratio": 0, "fill_ratio": 0.37849596022374143, "overlap_ratio": 0, "silhouette_mismatch_ratio": 0.26432291666666669, "cavity_probe_clear": false, "silhouette_hash": "39efa955c865713f"}
+      }
+    }
+  ]
+}

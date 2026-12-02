@@ -1,0 +1,6 @@
+#ifndef BALL_APP_SEEDED_COMPOUND_PAIR_H
+#define BALL_APP_SEEDED_COMPOUND_PAIR_H
+int run_seeded_compound_pair_app(const char* profile_name);
+int run_seeded_compound_pair_vulkan_self_test(void);
+int run_seeded_compound_pair_sdl_fallback_self_test(void);
+#endif

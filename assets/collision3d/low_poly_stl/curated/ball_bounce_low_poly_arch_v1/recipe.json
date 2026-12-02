@@ -1,0 +1,91 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "ball_bounce_low_poly_arch_v1",
+  "display_name": "Ball Bounce Low-Poly Arch V1",
+  "recipe_family": "composite",
+  "tags": [
+    "ball_bounce",
+    "collision",
+    "concave",
+    "compound",
+    "low_poly"
+  ],
+  "recommended_first_material": "matte_green",
+  "notes": "Face-connected concave arch intended to retain an open collision passage after decomposition.",
+  "geometry": {
+    "parts": [
+      {
+        "name": "top",
+        "recipe_family": "box_panel",
+        "geometry": {
+          "width": 2.0,
+          "depth": 0.7,
+          "height": 0.4
+        },
+        "transform": {
+          "translate": [
+            0.0,
+            0.0,
+            0.8
+          ]
+        }
+      },
+      {
+        "name": "left_leg",
+        "recipe_family": "box_panel",
+        "geometry": {
+          "width": 0.35,
+          "depth": 0.7,
+          "height": 1.6
+        },
+        "transform": {
+          "translate": [
+            -0.825,
+            0.0,
+            -0.2
+          ]
+        }
+      },
+      {
+        "name": "right_leg",
+        "recipe_family": "box_panel",
+        "geometry": {
+          "width": 0.35,
+          "depth": 0.7,
+          "height": 1.6
+        },
+        "transform": {
+          "translate": [
+            0.825,
+            0.0,
+            -0.2
+          ]
+        }
+      }
+    ],
+    "attachment_checks": [
+      {
+        "name": "top_on_left_leg",
+        "a": "top",
+        "b": "left_leg",
+        "relation": "z_min_to_z_max",
+        "overlap_axes": [
+          "x",
+          "y"
+        ],
+        "tolerance": 1e-06
+      },
+      {
+        "name": "top_on_right_leg",
+        "a": "top",
+        "b": "right_leg",
+        "relation": "z_min_to_z_max",
+        "overlap_axes": [
+          "x",
+          "y"
+        ],
+        "tolerance": 1e-06
+      }
+    ]
+  }
+}

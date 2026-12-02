@@ -1,0 +1,6 @@
+#ifndef BALL_BOUNCE_SIM_APP_RIGID3D_CCD_COMPARE_SHELL_H
+#define BALL_BOUNCE_SIM_APP_RIGID3D_CCD_COMPARE_SHELL_H
+
+int run_rigid_3d_ccd_compare_app(const char* profile_name);
+
+#endif

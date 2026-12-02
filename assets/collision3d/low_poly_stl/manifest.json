@@ -1,0 +1,96 @@
+{
+  "schema": "curated_stl_test_library_manifest_v1",
+  "assets": [
+    {
+      "id": "ball_bounce_low_poly_cube_v1",
+      "display_name": "Ball Bounce Low-Poly Cube V1",
+      "status": "curated_procedural_recipe_source",
+      "source_path": "curated/ball_bounce_low_poly_cube_v1/source/ball_bounce_low_poly_cube_v1.stl",
+      "recipe_path": "curated/ball_bounce_low_poly_cube_v1/recipe.json",
+      "summary_path": "curated/ball_bounce_low_poly_cube_v1/generation_summary.json",
+      "source_format": "stl_ascii_procedural",
+      "file_size_bytes": 1849,
+      "triangle_count": 12,
+      "sha256": "81b8cc056c5db36345c85974e1debbcac1a0312af6beb39062bdfa7389b8086c",
+      "recipe_family": "box_panel",
+      "stress_tags": [
+        "ball_bounce",
+        "collision",
+        "convex",
+        "low_poly"
+      ],
+      "recommended_first_material": "matte_blue",
+      "runtime_asset_id": "asset_stl_ball_bounce_low_poly_cube_v1",
+      "notes": "Convex control object for the imported STL collision lab."
+    },
+    {
+      "id": "ball_bounce_low_poly_floor_v1",
+      "display_name": "Ball Bounce Low-Poly Floor V1",
+      "status": "curated_procedural_recipe_source",
+      "source_path": "curated/ball_bounce_low_poly_floor_v1/source/ball_bounce_low_poly_floor_v1.stl",
+      "recipe_path": "curated/ball_bounce_low_poly_floor_v1/recipe.json",
+      "summary_path": "curated/ball_bounce_low_poly_floor_v1/generation_summary.json",
+      "source_format": "stl_ascii_procedural",
+      "file_size_bytes": 1887,
+      "triangle_count": 12,
+      "sha256": "57d58270ca2eb7db9caed9c20f3b2d6033a27bb8f9e9ac36d8190cf1bba9dc79",
+      "recipe_family": "box_panel",
+      "stress_tags": [
+        "ball_bounce",
+        "collision",
+        "convex",
+        "low_poly",
+        "static"
+      ],
+      "recommended_first_material": "matte_gray",
+      "runtime_asset_id": "asset_stl_ball_bounce_low_poly_floor_v1",
+      "notes": "Static reference slab for the imported STL collision lab."
+    },
+    {
+      "id": "ball_bounce_low_poly_u_bracket_v1",
+      "display_name": "Ball Bounce Low-Poly U Bracket V1",
+      "status": "curated_procedural_recipe_source",
+      "source_path": "curated/ball_bounce_low_poly_u_bracket_v1/source/ball_bounce_low_poly_u_bracket_v1.stl",
+      "recipe_path": "curated/ball_bounce_low_poly_u_bracket_v1/recipe.json",
+      "summary_path": "curated/ball_bounce_low_poly_u_bracket_v1/generation_summary.json",
+      "source_format": "stl_ascii_procedural",
+      "file_size_bytes": 5069,
+      "triangle_count": 36,
+      "sha256": "b9822a040b6f382ad1fc22a9891c67f4efa4243824555df6ee771e0781ff7a01",
+      "recipe_family": "composite",
+      "stress_tags": [
+        "ball_bounce",
+        "collision",
+        "concave",
+        "compound",
+        "low_poly"
+      ],
+      "recommended_first_material": "matte_orange",
+      "runtime_asset_id": "asset_stl_ball_bounce_low_poly_u_bracket_v1",
+      "notes": "Face-connected concave U shape intended to decompose into multiple convex collision children."
+    },
+    {
+      "id": "ball_bounce_low_poly_arch_v1",
+      "display_name": "Ball Bounce Low-Poly Arch V1",
+      "status": "curated_procedural_recipe_source",
+      "source_path": "curated/ball_bounce_low_poly_arch_v1/source/ball_bounce_low_poly_arch_v1.stl",
+      "recipe_path": "curated/ball_bounce_low_poly_arch_v1/recipe.json",
+      "summary_path": "curated/ball_bounce_low_poly_arch_v1/generation_summary.json",
+      "source_format": "stl_ascii_procedural",
+      "file_size_bytes": 4951,
+      "triangle_count": 36,
+      "sha256": "3b1d10a4bb772295edabf4c8af365fdd29cb4dbe9126f0265367826eee690449",
+      "recipe_family": "composite",
+      "stress_tags": [
+        "ball_bounce",
+        "collision",
+        "concave",
+        "compound",
+        "low_poly"
+      ],
+      "recommended_first_material": "matte_green",
+      "runtime_asset_id": "asset_stl_ball_bounce_low_poly_arch_v1",
+      "notes": "Face-connected concave arch intended to retain an open collision passage after decomposition."
+    }
+  ]
+}

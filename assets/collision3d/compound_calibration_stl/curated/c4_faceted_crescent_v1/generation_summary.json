@@ -1,0 +1,37 @@
+{
+  "schema": "procedural_stl_generation_summary_v1",
+  "asset_id": "c4_faceted_crescent_v1",
+  "display_name": "C4 Faceted Crescent Calibration",
+  "recipe_family": "polygon_extrusion",
+  "stl_path": "curated/c4_faceted_crescent_v1/source/c4_faceted_crescent_v1.stl",
+  "recipe_path": "curated/c4_faceted_crescent_v1/recipe.json",
+  "summary_path": "curated/c4_faceted_crescent_v1/generation_summary.json",
+  "triangle_count": 76,
+  "bounds": {
+    "min": {
+      "x": -0.4592,
+      "y": -1.1989,
+      "z": -0.29
+    },
+    "max": {
+      "x": 1.1715,
+      "y": 1.1989,
+      "z": 0.29
+    },
+    "span": {
+      "x": 1.6307,
+      "y": 2.3978,
+      "z": 0.58
+    }
+  },
+  "file_size_bytes": 12861,
+  "sha256": "02926dcf9a984f1705117772e35ac6c83f1e231e751d265a5592b04ad00b1383",
+  "tags": [
+    "project_owned",
+    "watertight",
+    "connected",
+    "phase39a",
+    "cavity",
+    "faceted"
+  ]
+}

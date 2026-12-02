@@ -1,0 +1,206 @@
+ball_collision_representation_artifact_v1
+manifest_sha256 209481c245f42b06275eb1160a35d34fd4523abc26b22a8a1428c3a21e4dd3e9
+calibration C4
+source c4_faceted_crescent_v1 02926dcf9a984f1705117772e35ac6c83f1e231e751d265a5592b04ad00b1383
+role authored_reference
+status accepted
+capabilities 31
+identity a24dd34f02a08547 a5e321c5e1846176 e6d9ff139e3fc570
+hashes 66e09896c84b9019 97b7a4ba80ddc40e
+compound c4_faceted_crescent_v1_authored_reference 9
+source_mass 0x1.1f4d6b49a357ap+0 0x1p+0 0x1.c83754e1c5cbp-1 0x1.1f4d6b49a357ap+0
+source_com 0x1.c37b1861c9a4ap-2 0x1.c83754e1c5cbp-60 0x1.c83754e1c5cbp-59
+source_inertia 0x1.1ee0c8240e5e2p-1 0x1.babc1abbb3decp-59 -0x1.075cbcd208385p-57 0x1.babc1abbb3decp-59 0x1.6a613385589f6p-1 0x1.abb3df93a96e5p-59 -0x1.075cbcd208385p-57 0x1.abb3df93a96e5p-59 0x1.a0d4c222fe26p-3
+frame_center 0x1.c37b1861c9a4ap-2 0x1.c83754e1c5cbp-60 0x1.c83754e1c5cbp-59
+frame_matrix 0x0p+0 0x1p+0 0x0p+0 0x0p+0 0x0p+0 0x1p+0 0x1p+0 0x0p+0 0x0p+0
+frame_moments 0x1.a0d4c222fe26p-3 0x1.1ee0c8240e5e2p-1 0x1.6a613385589f6p-1
+part c4_faceted_crescent_v1_reference_region_00 c4_faceted_crescent_v1_reference_region_00 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v -0x1.d63886594af4fp-2 -0x1.28f5c28f5c28fp-2 0x1.1bd3c36113405p+0
+v -0x1.d63886594af4fp-2 0x1.28f5c28f5c28fp-2 0x1.1bd3c36113405p+0
+v -0x1.fd566cf41f213p-3 -0x1.28f5c28f5c28fp-2 0x1.3374bc6a7ef9ep-1
+v -0x1.fd566cf41f213p-3 0x1.28f5c28f5c28fp-2 0x1.3374bc6a7ef9ep-1
+v 0x1.d14e3bcd35a86p-6 -0x1.28f5c28f5c28fp-2 0x1.4c7e28240b78p-1
+v 0x1.d14e3bcd35a86p-6 0x1.28f5c28f5c28fp-2 0x1.4c7e28240b78p-1
+v 0x1.ac710cb295e9ep-5 -0x1.28f5c28f5c28fp-2 0x1.32eb1c432ca58p+0
+v 0x1.ac710cb295e9ep-5 0x1.28f5c28f5c28fp-2 0x1.32eb1c432ca58p+0
+f 0 1 2
+f 0 2 6
+f 0 6 7
+f 0 7 1
+f 1 3 2
+f 1 5 3
+f 1 7 5
+f 2 3 5
+f 2 4 6
+f 2 5 4
+f 4 5 6
+f 5 7 6
+part c4_faceted_crescent_v1_reference_region_01 c4_faceted_crescent_v1_reference_region_01 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v 0x1.d14e3bcd35a86p-6 -0x1.28f5c28f5c28fp-2 0x1.4c7e28240b78p-1
+v 0x1.d14e3bcd35a86p-6 0x1.28f5c28f5c28fp-2 0x1.4c7e28240b78p-1
+v 0x1.ac710cb295e9ep-5 -0x1.28f5c28f5c28fp-2 0x1.32eb1c432ca58p+0
+v 0x1.ac710cb295e9ep-5 0x1.28f5c28f5c28fp-2 0x1.32eb1c432ca58p+0
+v 0x1.334d6a161e4f7p-2 -0x1.28f5c28f5c28fp-2 0x1.27381d7dbf488p-1
+v 0x1.334d6a161e4f7p-2 0x1.28f5c28f5c28fp-2 0x1.27381d7dbf488p-1
+v 0x1.1bb2fec56d5dp-1 -0x1.28f5c28f5c28fp-2 0x1.107c84b5dcc64p+0
+v 0x1.1bb2fec56d5dp-1 0x1.28f5c28f5c28fp-2 0x1.107c84b5dcc64p+0
+f 0 1 4
+f 0 2 1
+f 0 4 2
+f 1 2 3
+f 1 3 7
+f 1 5 4
+f 1 7 5
+f 2 4 6
+f 2 6 7
+f 2 7 3
+f 4 5 7
+f 4 7 6
+part c4_faceted_crescent_v1_reference_region_02 c4_faceted_crescent_v1_reference_region_02 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v 0x1.334d6a161e4f7p-2 -0x1.28f5c28f5c28fp-2 0x1.27381d7dbf488p-1
+v 0x1.334d6a161e4f7p-2 0x1.28f5c28f5c28fp-2 0x1.27381d7dbf488p-1
+v 0x1.0809d495182aap-1 -0x1.28f5c28f5c28fp-2 0x1.9532617c1bda5p-2
+v 0x1.0809d495182aap-1 0x1.28f5c28f5c28fp-2 0x1.9532617c1bda5p-2
+v 0x1.1bb2fec56d5dp-1 -0x1.28f5c28f5c28fp-2 0x1.107c84b5dcc64p+0
+v 0x1.1bb2fec56d5dp-1 0x1.28f5c28f5c28fp-2 0x1.107c84b5dcc64p+0
+v 0x1.e76c8b439581p-1 -0x1.28f5c28f5c28fp-2 0x1.7604189374bc7p-1
+v 0x1.e76c8b439581p-1 0x1.28f5c28f5c28fp-2 0x1.7604189374bc7p-1
+f 0 1 2
+f 0 2 6
+f 0 4 1
+f 0 6 4
+f 1 3 2
+f 1 4 5
+f 1 5 7
+f 1 7 3
+f 2 3 7
+f 2 7 6
+f 4 6 7
+f 4 7 5
+part c4_faceted_crescent_v1_reference_region_03 c4_faceted_crescent_v1_reference_region_03 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v 0x1.0809d495182aap-1 -0x1.28f5c28f5c28fp-2 0x1.9532617c1bda5p-2
+v 0x1.0809d495182aap-1 0x1.28f5c28f5c28fp-2 0x1.9532617c1bda5p-2
+v 0x1.44ea4a8c154cap-1 -0x1.28f5c28f5c28fp-2 0x1.2027525460aa6p-3
+v 0x1.44ea4a8c154cap-1 0x1.28f5c28f5c28fp-2 0x1.2027525460aa6p-3
+v 0x1.e76c8b439581p-1 -0x1.28f5c28f5c28fp-2 0x1.7604189374bc7p-1
+v 0x1.e76c8b439581p-1 0x1.28f5c28f5c28fp-2 0x1.7604189374bc7p-1
+v 0x1.2be76c8b43958p+0 -0x1.28f5c28f5c28fp-2 0x1.09eecbfb15b57p-2
+v 0x1.2be76c8b43958p+0 0x1.28f5c28f5c28fp-2 0x1.09eecbfb15b57p-2
+f 0 1 2
+f 0 2 4
+f 0 4 1
+f 1 3 2
+f 1 4 5
+f 1 5 7
+f 1 7 3
+f 2 3 7
+f 2 6 4
+f 2 7 6
+f 4 6 7
+f 4 7 5
+part c4_faceted_crescent_v1_reference_region_04 c4_faceted_crescent_v1_reference_region_04 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v 0x1.44ea4a8c154cap-1 -0x1.28f5c28f5c28fp-2 -0x1.2027525460aa6p-3
+v 0x1.44ea4a8c154cap-1 -0x1.28f5c28f5c28fp-2 0x1.2027525460aa6p-3
+v 0x1.44ea4a8c154cap-1 0x1.28f5c28f5c28fp-2 -0x1.2027525460aa6p-3
+v 0x1.44ea4a8c154cap-1 0x1.28f5c28f5c28fp-2 0x1.2027525460aa6p-3
+v 0x1.2be76c8b43958p+0 -0x1.28f5c28f5c28fp-2 -0x1.09eecbfb15b57p-2
+v 0x1.2be76c8b43958p+0 -0x1.28f5c28f5c28fp-2 0x1.09eecbfb15b57p-2
+v 0x1.2be76c8b43958p+0 0x1.28f5c28f5c28fp-2 -0x1.09eecbfb15b57p-2
+v 0x1.2be76c8b43958p+0 0x1.28f5c28f5c28fp-2 0x1.09eecbfb15b57p-2
+f 0 1 2
+f 0 2 4
+f 0 4 1
+f 1 3 2
+f 1 4 5
+f 1 5 7
+f 1 7 3
+f 2 3 7
+f 2 6 4
+f 2 7 6
+f 4 6 7
+f 4 7 5
+part c4_faceted_crescent_v1_reference_region_05 c4_faceted_crescent_v1_reference_region_05 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v 0x1.0809d495182aap-1 -0x1.28f5c28f5c28fp-2 -0x1.9532617c1bda5p-2
+v 0x1.0809d495182aap-1 0x1.28f5c28f5c28fp-2 -0x1.9532617c1bda5p-2
+v 0x1.44ea4a8c154cap-1 -0x1.28f5c28f5c28fp-2 -0x1.2027525460aa6p-3
+v 0x1.44ea4a8c154cap-1 0x1.28f5c28f5c28fp-2 -0x1.2027525460aa6p-3
+v 0x1.e76c8b439581p-1 -0x1.28f5c28f5c28fp-2 -0x1.7604189374bc7p-1
+v 0x1.e76c8b439581p-1 0x1.28f5c28f5c28fp-2 -0x1.7604189374bc7p-1
+v 0x1.2be76c8b43958p+0 -0x1.28f5c28f5c28fp-2 -0x1.09eecbfb15b57p-2
+v 0x1.2be76c8b43958p+0 0x1.28f5c28f5c28fp-2 -0x1.09eecbfb15b57p-2
+f 0 1 4
+f 0 2 1
+f 0 4 2
+f 1 2 3
+f 1 3 7
+f 1 5 4
+f 1 7 5
+f 2 4 6
+f 2 6 7
+f 2 7 3
+f 4 5 7
+f 4 7 6
+part c4_faceted_crescent_v1_reference_region_06 c4_faceted_crescent_v1_reference_region_06 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v 0x1.334d6a161e4f7p-2 -0x1.28f5c28f5c28fp-2 -0x1.27381d7dbf488p-1
+v 0x1.334d6a161e4f7p-2 0x1.28f5c28f5c28fp-2 -0x1.27381d7dbf488p-1
+v 0x1.0809d495182aap-1 -0x1.28f5c28f5c28fp-2 -0x1.9532617c1bda5p-2
+v 0x1.0809d495182aap-1 0x1.28f5c28f5c28fp-2 -0x1.9532617c1bda5p-2
+v 0x1.1bb2fec56d5dp-1 -0x1.28f5c28f5c28fp-2 -0x1.107c84b5dcc64p+0
+v 0x1.1bb2fec56d5dp-1 0x1.28f5c28f5c28fp-2 -0x1.107c84b5dcc64p+0
+v 0x1.e76c8b439581p-1 -0x1.28f5c28f5c28fp-2 -0x1.7604189374bc7p-1
+v 0x1.e76c8b439581p-1 0x1.28f5c28f5c28fp-2 -0x1.7604189374bc7p-1
+f 0 1 4
+f 0 2 1
+f 0 4 6
+f 0 6 2
+f 1 2 3
+f 1 3 7
+f 1 5 4
+f 1 7 5
+f 2 6 7
+f 2 7 3
+f 4 5 7
+f 4 7 6
+part c4_faceted_crescent_v1_reference_region_07 c4_faceted_crescent_v1_reference_region_07 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v 0x1.d14e3bcd35a86p-6 -0x1.28f5c28f5c28fp-2 -0x1.4c7e28240b78p-1
+v 0x1.d14e3bcd35a86p-6 0x1.28f5c28f5c28fp-2 -0x1.4c7e28240b78p-1
+v 0x1.ac710cb295e9ep-5 -0x1.28f5c28f5c28fp-2 -0x1.32eb1c432ca58p+0
+v 0x1.ac710cb295e9ep-5 0x1.28f5c28f5c28fp-2 -0x1.32eb1c432ca58p+0
+v 0x1.334d6a161e4f7p-2 -0x1.28f5c28f5c28fp-2 -0x1.27381d7dbf488p-1
+v 0x1.334d6a161e4f7p-2 0x1.28f5c28f5c28fp-2 -0x1.27381d7dbf488p-1
+v 0x1.1bb2fec56d5dp-1 -0x1.28f5c28f5c28fp-2 -0x1.107c84b5dcc64p+0
+v 0x1.1bb2fec56d5dp-1 0x1.28f5c28f5c28fp-2 -0x1.107c84b5dcc64p+0
+f 0 1 2
+f 0 2 4
+f 0 4 1
+f 1 3 2
+f 1 4 5
+f 1 5 7
+f 1 7 3
+f 2 3 7
+f 2 6 4
+f 2 7 6
+f 4 6 7
+f 4 7 5
+part c4_faceted_crescent_v1_reference_region_08 c4_faceted_crescent_v1_reference_region_08 8 12 -0x1.c83754e1c5cbp-59 -0x1.c37b1861c9a4ap-2 -0x1.c83754e1c5cbp-60 0x1p-1 0x1p-1 0x1p-1 0x1p-1
+v -0x1.d63886594af4fp-2 -0x1.28f5c28f5c28fp-2 -0x1.1bd3c36113405p+0
+v -0x1.d63886594af4fp-2 0x1.28f5c28f5c28fp-2 -0x1.1bd3c36113405p+0
+v -0x1.fd566cf41f213p-3 -0x1.28f5c28f5c28fp-2 -0x1.3374bc6a7ef9ep-1
+v -0x1.fd566cf41f213p-3 0x1.28f5c28f5c28fp-2 -0x1.3374bc6a7ef9ep-1
+v 0x1.d14e3bcd35a86p-6 -0x1.28f5c28f5c28fp-2 -0x1.4c7e28240b78p-1
+v 0x1.d14e3bcd35a86p-6 0x1.28f5c28f5c28fp-2 -0x1.4c7e28240b78p-1
+v 0x1.ac710cb295e9ep-5 -0x1.28f5c28f5c28fp-2 -0x1.32eb1c432ca58p+0
+v 0x1.ac710cb295e9ep-5 0x1.28f5c28f5c28fp-2 -0x1.32eb1c432ca58p+0
+f 0 1 7
+f 0 2 1
+f 0 6 2
+f 0 7 6
+f 1 2 3
+f 1 3 5
+f 1 5 7
+f 2 4 5
+f 2 5 3
+f 2 6 4
+f 4 6 5
+f 5 6 7
+end

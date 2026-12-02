@@ -1,0 +1,5 @@
+#ifndef BALL_COLLISION_REPRESENTATION_LIMITS_3D_H
+#define BALL_COLLISION_REPRESENTATION_LIMITS_3D_H
+/* standard64 stays the default. complex256 is explicit source-patch intake. */
+enum { BALL_COLLISION_STANDARD_CHILDREN_3D=64, BALL_COLLISION_COMPLEX_CHILDREN_3D=256 };
+#endif

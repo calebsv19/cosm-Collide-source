@@ -1,0 +1,68 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "c3_stepped_cross_v1",
+  "display_name": "C3 Stepped Cross Calibration",
+  "recipe_family": "polygon_extrusion",
+  "tags": [
+    "project_owned",
+    "watertight",
+    "connected",
+    "phase39a",
+    "multi_seam"
+  ],
+  "recommended_first_material": "matte_calibration_blue",
+  "notes": "Phase 39A five-region exact cross fixture.",
+  "geometry": {
+    "thickness": 0.64,
+    "outline": [
+      [
+        -0.4,
+        -1.2
+      ],
+      [
+        0.4,
+        -1.2
+      ],
+      [
+        0.4,
+        -0.4
+      ],
+      [
+        1.2,
+        -0.4
+      ],
+      [
+        1.2,
+        0.4
+      ],
+      [
+        0.4,
+        0.4
+      ],
+      [
+        0.4,
+        1.2
+      ],
+      [
+        -0.4,
+        1.2
+      ],
+      [
+        -0.4,
+        0.4
+      ],
+      [
+        -1.2,
+        0.4
+      ],
+      [
+        -1.2,
+        -0.4
+      ],
+      [
+        -0.4,
+        -0.4
+      ]
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "procedural_stl_generation_summary_v1",
+  "asset_id": "c2_u_channel_v1",
+  "display_name": "C2 U Channel Calibration",
+  "recipe_family": "polygon_extrusion",
+  "stl_path": "curated/c2_u_channel_v1/source/c2_u_channel_v1.stl",
+  "recipe_path": "curated/c2_u_channel_v1/recipe.json",
+  "summary_path": "curated/c2_u_channel_v1/generation_summary.json",
+  "triangle_count": 28,
+  "bounds": {
+    "min": {
+      "x": -1.2,
+      "y": -1.0,
+      "z": -0.35
+    },
+    "max": {
+      "x": 1.2,
+      "y": 1.2,
+      "z": 0.35
+    },
+    "span": {
+      "x": 2.4,
+      "y": 2.2,
+      "z": 0.7
+    }
+  },
+  "file_size_bytes": 3987,
+  "sha256": "0da0eacd10e7197c77923c29bcb6fcb0325616e9c21f7f18e2523a7440057aac",
+  "tags": [
+    "project_owned",
+    "watertight",
+    "connected",
+    "phase39a",
+    "cavity"
+  ]
+}

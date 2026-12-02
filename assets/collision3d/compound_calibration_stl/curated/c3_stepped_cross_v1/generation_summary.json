@@ -1,0 +1,36 @@
+{
+  "schema": "procedural_stl_generation_summary_v1",
+  "asset_id": "c3_stepped_cross_v1",
+  "display_name": "C3 Stepped Cross Calibration",
+  "recipe_family": "polygon_extrusion",
+  "stl_path": "curated/c3_stepped_cross_v1/source/c3_stepped_cross_v1.stl",
+  "recipe_path": "curated/c3_stepped_cross_v1/recipe.json",
+  "summary_path": "curated/c3_stepped_cross_v1/generation_summary.json",
+  "triangle_count": 44,
+  "bounds": {
+    "min": {
+      "x": -1.2,
+      "y": -1.2,
+      "z": -0.32
+    },
+    "max": {
+      "x": 1.2,
+      "y": 1.2,
+      "z": 0.32
+    },
+    "span": {
+      "x": 2.4,
+      "y": 2.4,
+      "z": 0.64
+    }
+  },
+  "file_size_bytes": 6317,
+  "sha256": "d55fc796f8a94c9c25d13cfd83e77039556f96f9b1ee39e598dcdcea314f6ddf",
+  "tags": [
+    "project_owned",
+    "watertight",
+    "connected",
+    "phase39a",
+    "multi_seam"
+  ]
+}

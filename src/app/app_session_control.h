@@ -1,0 +1,8 @@
+#ifndef BALL_BOUNCE_SIM_APP_SESSION_CONTROL_H
+#define BALL_BOUNCE_SIM_APP_SESSION_CONTROL_H
+
+void ball_bounce_sim_app_session_set_hosted(int hosted);
+void ball_bounce_sim_app_session_record_escape(void);
+int ball_bounce_sim_app_session_consume_return_request(void);
+
+#endif

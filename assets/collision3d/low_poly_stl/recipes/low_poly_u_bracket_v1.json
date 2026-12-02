@@ -1,0 +1,20 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "ball_bounce_low_poly_u_bracket_v1",
+  "display_name": "Ball Bounce Low-Poly U Bracket V1",
+  "recipe_family": "composite",
+  "tags": ["ball_bounce", "collision", "concave", "compound", "low_poly"],
+  "recommended_first_material": "matte_orange",
+  "notes": "Face-connected concave U shape intended to decompose into multiple convex collision children.",
+  "geometry": {
+    "parts": [
+      {"name": "base", "recipe_family": "box_panel", "geometry": {"width": 2.4, "depth": 0.8, "height": 0.4}, "transform": {"translate": [0.0, 0.0, -0.8]}},
+      {"name": "left_leg", "recipe_family": "box_panel", "geometry": {"width": 0.4, "depth": 0.8, "height": 1.8}, "transform": {"translate": [-1.0, 0.0, 0.3]}},
+      {"name": "right_leg", "recipe_family": "box_panel", "geometry": {"width": 0.4, "depth": 0.8, "height": 1.8}, "transform": {"translate": [1.0, 0.0, 0.3]}}
+    ],
+    "attachment_checks": [
+      {"name": "left_leg_on_base", "a": "left_leg", "b": "base", "relation": "z_min_to_z_max", "overlap_axes": ["x", "y"], "tolerance": 0.000001},
+      {"name": "right_leg_on_base", "a": "right_leg", "b": "base", "relation": "z_min_to_z_max", "overlap_axes": ["x", "y"], "tolerance": 0.000001}
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "procedural_stl_generation_summary_v1",
+  "asset_id": "ball_bounce_low_poly_u_bracket_v1",
+  "display_name": "Ball Bounce Low-Poly U Bracket V1",
+  "recipe_family": "composite",
+  "stl_path": "curated/ball_bounce_low_poly_u_bracket_v1/source/ball_bounce_low_poly_u_bracket_v1.stl",
+  "recipe_path": "curated/ball_bounce_low_poly_u_bracket_v1/recipe.json",
+  "summary_path": "curated/ball_bounce_low_poly_u_bracket_v1/generation_summary.json",
+  "triangle_count": 36,
+  "bounds": {
+    "min": {
+      "x": -1.2,
+      "y": -0.4,
+      "z": -1.0
+    },
+    "max": {
+      "x": 1.2,
+      "y": 0.4,
+      "z": 1.2
+    },
+    "span": {
+      "x": 2.4,
+      "y": 0.8,
+      "z": 2.2
+    }
+  },
+  "file_size_bytes": 5069,
+  "sha256": "b9822a040b6f382ad1fc22a9891c67f4efa4243824555df6ee771e0781ff7a01",
+  "tags": [
+    "ball_bounce",
+    "collision",
+    "concave",
+    "compound",
+    "low_poly"
+  ],
+  "structural_summary": {
+    "parts": {
+      "base": {
+        "index": 0,
+        "recipe_family": "box_panel",
+        "bounds": {
+          "min": {
+            "x": -1.2,
+            "y": -0.4,
+            "z": -1.0
+          },
+          "max": {
+            "x": 1.2,
+            "y": 0.4,
+            "z": -0.6000000000000001
+          },
+          "span": {
+            "x": 2.4,
+            "y": 0.8,
+            "z": 0.3999999999999999
+          }
+        }
+      },
+      "left_leg": {
+        "index": 1,
+        "recipe_family": "box_panel",
+        "bounds": {
+          "min": {
+            "x": -1.2,
+            "y": -0.4,
+            "z": -0.6000000000000001
+          },
+          "max": {
+            "x": -0.8,
+            "y": 0.4,
+            "z": 1.2
+          },
+          "span": {
+            "x": 0.3999999999999999,
+            "y": 0.8,
+            "z": 1.8
+          }
+        }
+      },
+      "right_leg": {
+        "index": 2,
+        "recipe_family": "box_panel",
+        "bounds": {
+          "min": {
+            "x": 0.8,
+            "y": -0.4,
+            "z": -0.6000000000000001
+          },
+          "max": {
+            "x": 1.2,
+            "y": 0.4,
+            "z": 1.2
+          },
+          "span": {
+            "x": 0.3999999999999999,
+            "y": 0.8,
+            "z": 1.8
+          }
+        }
+      }
+    },
+    "attachment_checks": [
+      {
+        "name": "left_leg_on_base",
+        "a": "left_leg",
+        "b": "base",
+        "relation": "z_min_to_z_max",
+        "delta": 0.0,
+        "tolerance": 1e-06,
+        "overlap_axes": [
+          "x",
+          "y"
+        ],
+        "status": "pass"
+      },
+      {
+        "name": "right_leg_on_base",
+        "a": "right_leg",
+        "b": "base",
+        "relation": "z_min_to_z_max",
+        "delta": 0.0,
+        "tolerance": 1e-06,
+        "overlap_axes": [
+          "x",
+          "y"
+        ],
+        "status": "pass"
+      }
+    ]
+  }
+}

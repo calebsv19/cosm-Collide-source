@@ -1,0 +1,42 @@
+{
+  "files": {
+    "core/core_mesh_asset/Makefile": "7e8613980b86e2e66e58bb9dff816a1cfa82fb4bd42eff45e2e338423154c18d",
+    "core/core_mesh_asset/VERSION": "967d9afb101346667166f2e76e81910bc190488d7d41d50ca0072e9d92f00e32",
+    "core/core_mesh_asset/include/core_mesh_asset.h": "29d7893c24812886a082f94e01195e498164ff9486ddc56ffbc56725bb621f08",
+    "core/core_mesh_asset/src/core_mesh_asset.c": "263aa50d1f6b445ca964d92706a2a980584054363d1eecb56be8e5ac1cf053b5",
+    "core/core_mesh_asset/src/core_mesh_asset_authoring_document.c": "0f8c816caf1fdaeaef3f50124f0e40017d187bf03217c786bc935809e4dcfa7b",
+    "core/core_mesh_asset/src/core_mesh_asset_runtime_document.c": "f7982c9ed81e14a5daecee49b0ddc1c37f34a21be76b7d994677722a46592725",
+    "core/core_mesh_asset/src/core_mesh_asset_surface.inc": "449caca8bf38a201ce467b4bef47edd6cf599c3ab29ad24017910cdb0f25a4a0",
+    "core/core_mesh_compile/Makefile": "386511bce0a8400b3131aeae1df3bffca3f4c29f2a4e7c89e1b8fe573f8a549e",
+    "core/core_mesh_compile/VERSION": "a66780da23103beaf12432b418508966b31a2a3a787f9468a5b6cdaa8667c1ef",
+    "core/core_mesh_compile/src/core_mesh_compile_imported_mesh.c": "75503b5d40dad04ef33b1ddf4a425bea7b51428309a59b36b6addc4569a912cd",
+    "core/core_mesh_compile/src/core_mesh_compile_normals.c": "d622854c5e7e92623f89c7cc8fcc85ce4d7fe79e1316b02ef348f770318b6504",
+    "core/core_mesh_compile/src/core_mesh_compile_obj.inc": "efb13bb9aaaafc651b32932700f21ed2d65c1f886884d87c478d4fbbd152eb40",
+    "core/core_pack/Makefile": "c5ee936de52e0229a64ff89db73fa550b4af46470f053dc44f6758780b3363ad",
+    "core/core_pack/VERSION": "77123b8e4bdbd54505bf6e8021527ac60281602a06fe307564532c4dba39dbca",
+    "core/core_pack/src/core_pack.c": "15131deadab39911d6d5d930cf45ef9dcc420496c41f89b3ceaa8fad1c36d71a",
+    "vk_renderer/VERSION": "3eb1ef94b5890ca727158b106142685c8733b0ace5bcb4cf3f0ac14f9f0643f4",
+    "vk_renderer/include/vk_renderer.h": "974edddad0210e5b0956db9341166f098bae632b63931dc90e8d0d2948de8c00",
+    "vk_renderer/include/vk_renderer_config.h": "35d3d1182568bb3139285dd0dfe6431cdb32cf8175462e20b33b8bd84b4a9916",
+    "vk_renderer/include/vk_renderer_pipeline.h": "b380a0408edc925e401d9d98d1341522b2ccccf27e4beb222f2426b498a2eb8f",
+    "vk_renderer/shaders/depth.vert": "d63aab1d411ea1c8efcf5f7e5eb0b34807bd24bce68c342828da8d6bb3439c10",
+    "vk_renderer/shaders/depth.vert.spv": "fc304dde4ece9aafb41cc2aee1500eda8c945d4b5b40c41810cc8f92caf7a089",
+    "vk_renderer/src/vk_renderer.c": "f206af2d87058f5e08a524dbd93779e3cc5224da86965cc19ad6b516ca1c8e62",
+    "vk_renderer/src/vk_renderer_config.c": "383f64906fb762a2b5768a49621c45900f36f0f87ef556797fb865cfb436a493",
+    "vk_renderer/src/vk_renderer_depth.c": "dfeec503cd2a68d492c7a9056b4b8ef3900158d0739589a9c081e9577d933bc6",
+    "vk_renderer/src/vk_renderer_depth_internal.h": "677ed6659a231cdc8551e072aefcc67fa27567c72f295fdd8cd00ed7acc82014",
+    "vk_renderer/src/vk_renderer_memory.c": "524373a100dfba5523cdabb778c77175a4b538edd7c5d7c6343d3c42c599acff",
+    "vk_renderer/src/vk_renderer_pipeline.c": "26d2ecd6ad05283d9bf89710be096d8ab4edcf8a5610e34faa49daa23f2e2eba"
+  },
+  "legal_files": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "NOTICE": "6cf74cfb6230a860ef5610e04e1c4b168bdcfd2182d6ebf83c93d283719b8c8b"
+  },
+  "license": "Apache-2.0",
+  "versions": {
+    "core_mesh_asset": "0.7.0",
+    "core_mesh_compile": "0.8.0",
+    "core_pack": "1.1.2",
+    "vk_renderer": "1.7.0"
+  }
+}

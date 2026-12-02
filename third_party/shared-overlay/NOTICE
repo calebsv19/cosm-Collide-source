@@ -1,0 +1,8 @@
+Cosm Collide shared build input export
+Copyright (c) 2026 Caleb S. V.
+
+The 27 files listed in MANIFEST.json are distributed under the Apache
+License, Version 2.0. This export contains the selected release-build input
+files from core_mesh_asset 0.7.0, core_mesh_compile 0.8.0, core_pack 1.1.2,
+and vk_renderer 1.7.0. The selected depth SPIR-V shader is paired with its
+GLSL source in the same export. Preserve existing attribution in the files.

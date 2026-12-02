@@ -1,0 +1,198 @@
+solid c2_u_channel_v1
+  facet normal 0 0 -1
+    outer loop
+      vertex 0.8 1.2 -0.35
+      vertex 1.2 1.2 -0.35
+      vertex 1.2 -1 -0.35
+    endloop
+  endfacet
+  facet normal 0 -0 1
+    outer loop
+      vertex 1.2 -1 0.35
+      vertex 1.2 1.2 0.35
+      vertex 0.8 1.2 0.35
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex 0.8 -0.6 -0.35
+      vertex 0.8 1.2 -0.35
+      vertex 1.2 -1 -0.35
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex 1.2 -1 0.35
+      vertex 0.8 1.2 0.35
+      vertex 0.8 -0.6 0.35
+    endloop
+  endfacet
+  facet normal 0 -0 -1
+    outer loop
+      vertex 0.8 -0.6 -0.35
+      vertex 1.2 -1 -0.35
+      vertex -1.2 -1 -0.35
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -1.2 -1 0.35
+      vertex 1.2 -1 0.35
+      vertex 0.8 -0.6 0.35
+    endloop
+  endfacet
+  facet normal 0 -0 -1
+    outer loop
+      vertex -0.8 -0.6 -0.35
+      vertex 0.8 -0.6 -0.35
+      vertex -1.2 -1 -0.35
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -1.2 -1 0.35
+      vertex 0.8 -0.6 0.35
+      vertex -0.8 -0.6 0.35
+    endloop
+  endfacet
+  facet normal -0 0 -1
+    outer loop
+      vertex -0.8 -0.6 -0.35
+      vertex -1.2 -1 -0.35
+      vertex -1.2 1.2 -0.35
+    endloop
+  endfacet
+  facet normal 0 0 1
+    outer loop
+      vertex -1.2 1.2 0.35
+      vertex -1.2 -1 0.35
+      vertex -0.8 -0.6 0.35
+    endloop
+  endfacet
+  facet normal 0 0 -1
+    outer loop
+      vertex -1.2 1.2 -0.35
+      vertex -0.8 1.2 -0.35
+      vertex -0.8 -0.6 -0.35
+    endloop
+  endfacet
+  facet normal 0 -0 1
+    outer loop
+      vertex -0.8 -0.6 0.35
+      vertex -0.8 1.2 0.35
+      vertex -1.2 1.2 0.35
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -1.2 -1 -0.35
+      vertex 1.2 -1 -0.35
+      vertex 1.2 -1 0.35
+    endloop
+  endfacet
+  facet normal 0 -1 0
+    outer loop
+      vertex -1.2 -1 -0.35
+      vertex 1.2 -1 0.35
+      vertex -1.2 -1 0.35
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1.2 -1 -0.35
+      vertex 1.2 1.2 -0.35
+      vertex 1.2 1.2 0.35
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex 1.2 -1 -0.35
+      vertex 1.2 1.2 0.35
+      vertex 1.2 -1 0.35
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 1.2 1.2 -0.35
+      vertex 0.8 1.2 -0.35
+      vertex 0.8 1.2 0.35
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 1.2 1.2 -0.35
+      vertex 0.8 1.2 0.35
+      vertex 1.2 1.2 0.35
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0.8 1.2 -0.35
+      vertex 0.8 -0.6 -0.35
+      vertex 0.8 -0.6 0.35
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex 0.8 1.2 -0.35
+      vertex 0.8 -0.6 0.35
+      vertex 0.8 1.2 0.35
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex 0.8 -0.6 -0.35
+      vertex -0.8 -0.6 -0.35
+      vertex -0.8 -0.6 0.35
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex 0.8 -0.6 -0.35
+      vertex -0.8 -0.6 0.35
+      vertex 0.8 -0.6 0.35
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex -0.8 -0.6 -0.35
+      vertex -0.8 1.2 -0.35
+      vertex -0.8 1.2 0.35
+    endloop
+  endfacet
+  facet normal 1 0 0
+    outer loop
+      vertex -0.8 -0.6 -0.35
+      vertex -0.8 1.2 0.35
+      vertex -0.8 -0.6 0.35
+    endloop
+  endfacet
+  facet normal 0 1 0
+    outer loop
+      vertex -0.8 1.2 -0.35
+      vertex -1.2 1.2 -0.35
+      vertex -1.2 1.2 0.35
+    endloop
+  endfacet
+  facet normal 0 1 -0
+    outer loop
+      vertex -0.8 1.2 -0.35
+      vertex -1.2 1.2 0.35
+      vertex -0.8 1.2 0.35
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -1.2 1.2 -0.35
+      vertex -1.2 -1 -0.35
+      vertex -1.2 -1 0.35
+    endloop
+  endfacet
+  facet normal -1 0 0
+    outer loop
+      vertex -1.2 1.2 -0.35
+      vertex -1.2 -1 0.35
+      vertex -1.2 1.2 0.35
+    endloop
+  endfacet
+endsolid c2_u_channel_v1

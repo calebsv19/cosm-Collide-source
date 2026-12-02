@@ -1,0 +1,23 @@
+ball_collision_decomposition_v1
+meta ball_bounce_low_poly_wide_floor_v1 18 16 0x1.47ae147ae147bp-4 1 0 1 0x1.0cccccccccccdp+4 0x1.0cccccccccccdp+4 0x0p+0 11388150502043896964 7819719237668477527
+part part_0000 ball_bounce_low_poly_wide_floor_v1 8 12 0x0p+0 0x0p+0 0x0p+0 0x1p+0 0x0p+0 0x0p+0 0x0p+0
+v -0x1.8p+2 0x1.6666666666666p-3 0x1p+1
+v 0x1.8p+2 -0x1.6666666666666p-3 0x1p+1
+v -0x1.8p+2 -0x1.6666666666666p-3 0x1p+1
+v -0x1.8p+2 0x1.6666666666666p-3 -0x1p+1
+v -0x1.8p+2 -0x1.6666666666666p-3 -0x1p+1
+v 0x1.8p+2 -0x1.6666666666666p-3 -0x1p+1
+v 0x1.8p+2 0x1.6666666666666p-3 0x1p+1
+v 0x1.8p+2 0x1.6666666666666p-3 -0x1p+1
+f 0 2 1
+f 3 5 4
+f 1 6 0
+f 5 3 7
+f 2 5 1
+f 2 4 5
+f 1 7 6
+f 1 5 7
+f 6 3 0
+f 6 7 3
+f 0 4 2
+f 0 3 4

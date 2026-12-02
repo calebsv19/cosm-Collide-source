@@ -1,0 +1,52 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "c2_u_channel_v1",
+  "display_name": "C2 U Channel Calibration",
+  "recipe_family": "polygon_extrusion",
+  "tags": [
+    "project_owned",
+    "watertight",
+    "connected",
+    "phase39a",
+    "cavity"
+  ],
+  "recommended_first_material": "matte_calibration_blue",
+  "notes": "Phase 39A three-region exact U fixture with an open cavity.",
+  "geometry": {
+    "thickness": 0.7,
+    "outline": [
+      [
+        -1.2,
+        -1.0
+      ],
+      [
+        1.2,
+        -1.0
+      ],
+      [
+        1.2,
+        1.2
+      ],
+      [
+        0.8,
+        1.2
+      ],
+      [
+        0.8,
+        -0.6
+      ],
+      [
+        -0.8,
+        -0.6
+      ],
+      [
+        -0.8,
+        1.2
+      ],
+      [
+        -1.2,
+        1.2
+      ]
+    ]
+  }
+}

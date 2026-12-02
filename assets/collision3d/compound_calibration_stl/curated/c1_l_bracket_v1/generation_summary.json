@@ -1,0 +1,36 @@
+{
+  "schema": "procedural_stl_generation_summary_v1",
+  "asset_id": "c1_l_bracket_v1",
+  "display_name": "C1 L Bracket Calibration",
+  "recipe_family": "polygon_extrusion",
+  "stl_path": "curated/c1_l_bracket_v1/source/c1_l_bracket_v1.stl",
+  "recipe_path": "curated/c1_l_bracket_v1/recipe.json",
+  "summary_path": "curated/c1_l_bracket_v1/generation_summary.json",
+  "triangle_count": 20,
+  "bounds": {
+    "min": {
+      "x": -1.0,
+      "y": -1.0,
+      "z": -0.3
+    },
+    "max": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 0.3
+    },
+    "span": {
+      "x": 2.0,
+      "y": 2.0,
+      "z": 0.6
+    }
+  },
+  "file_size_bytes": 2741,
+  "sha256": "1be7be9153ecce8d681dff00dd320b22bb316f75d5defb660c2984381d2867d9",
+  "tags": [
+    "project_owned",
+    "watertight",
+    "connected",
+    "phase39a",
+    "concave_collision"
+  ]
+}

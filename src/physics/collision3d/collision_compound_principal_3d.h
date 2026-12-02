@@ -1,0 +1,6 @@
+#ifndef BALL_COLLISION_COMPOUND_PRINCIPAL_3D_H
+#define BALL_COLLISION_COMPOUND_PRINCIPAL_3D_H
+#include "physics/collision3d/collision_compound_asset_3d.h"
+#include "physics/collision3d/collision_convex_asset_principal_3d.h"
+bool ball_collision_compound_asset_principalize_3d(const BallCollisionCompoundAsset3D*source,const char*asset_id,BallCollisionCompoundAsset3D*out_asset,BallCollisionPrincipalFrame3D*out_frame);
+#endif

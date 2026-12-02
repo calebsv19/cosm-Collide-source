@@ -1,0 +1,36 @@
+{
+  "schema": "procedural_stl_generation_summary_v1",
+  "asset_id": "c0_box_v1",
+  "display_name": "C0 Box Calibration",
+  "recipe_family": "polygon_extrusion",
+  "stl_path": "curated/c0_box_v1/source/c0_box_v1.stl",
+  "recipe_path": "curated/c0_box_v1/recipe.json",
+  "summary_path": "curated/c0_box_v1/generation_summary.json",
+  "triangle_count": 12,
+  "bounds": {
+    "min": {
+      "x": -1.0,
+      "y": -0.7,
+      "z": -0.3
+    },
+    "max": {
+      "x": 1.0,
+      "y": 0.7,
+      "z": 0.3
+    },
+    "span": {
+      "x": 2.0,
+      "y": 1.4,
+      "z": 0.6
+    }
+  },
+  "file_size_bytes": 1633,
+  "sha256": "ee123beedda982fd08995e31c138eeae1cef1ac34ad29aefd5351e10f90f7501",
+  "tags": [
+    "project_owned",
+    "watertight",
+    "connected",
+    "phase39a",
+    "convex_control"
+  ]
+}

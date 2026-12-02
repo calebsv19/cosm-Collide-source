@@ -1,0 +1,20 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "ball_bounce_low_poly_floor_v1",
+  "display_name": "Ball Bounce Low-Poly Floor V1",
+  "recipe_family": "box_panel",
+  "tags": [
+    "ball_bounce",
+    "collision",
+    "convex",
+    "low_poly",
+    "static"
+  ],
+  "recommended_first_material": "matte_gray",
+  "notes": "Static reference slab for the imported STL collision lab.",
+  "geometry": {
+    "width": 5.5,
+    "depth": 3.5,
+    "height": 0.35
+  }
+}

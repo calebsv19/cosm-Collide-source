@@ -1,0 +1,35 @@
+{
+  "schema": "procedural_stl_generation_summary_v1",
+  "asset_id": "ball_bounce_low_poly_cube_v1",
+  "display_name": "Ball Bounce Low-Poly Cube V1",
+  "recipe_family": "box_panel",
+  "stl_path": "curated/ball_bounce_low_poly_cube_v1/source/ball_bounce_low_poly_cube_v1.stl",
+  "recipe_path": "curated/ball_bounce_low_poly_cube_v1/recipe.json",
+  "summary_path": "curated/ball_bounce_low_poly_cube_v1/generation_summary.json",
+  "triangle_count": 12,
+  "bounds": {
+    "min": {
+      "x": -0.45,
+      "y": -0.45,
+      "z": -0.45
+    },
+    "max": {
+      "x": 0.45,
+      "y": 0.45,
+      "z": 0.45
+    },
+    "span": {
+      "x": 0.9,
+      "y": 0.9,
+      "z": 0.9
+    }
+  },
+  "file_size_bytes": 1849,
+  "sha256": "81b8cc056c5db36345c85974e1debbcac1a0312af6beb39062bdfa7389b8086c",
+  "tags": [
+    "ball_bounce",
+    "collision",
+    "convex",
+    "low_poly"
+  ]
+}

@@ -1,0 +1,10 @@
+#ifndef BALL_RIGID_COMPOUND_CONTACT_CACHE_3D_H
+#define BALL_RIGID_COMPOUND_CONTACT_CACHE_3D_H
+#include "physics/rigid3d/rigid_compound_contact_3d.h"
+typedef struct BallRigidCompoundCachedContact3D { uint64_t feature_key; double normal_impulse,tangent_impulse; unsigned generation; } BallRigidCompoundCachedContact3D;
+typedef struct BallRigidCompoundContactCache3D { unsigned generation; size_t count; BallRigidCompoundCachedContact3D entries[BALL_RIGID_COMPOUND_3D_MAX_CONTACTS]; } BallRigidCompoundContactCache3D;
+typedef struct BallRigidCompoundCacheBinding3D { uint64_t feature_key; double warm_normal_impulse,warm_tangent_impulse; bool matched; } BallRigidCompoundCacheBinding3D;
+void ball_rigid3d_compound_contact_cache_init(BallRigidCompoundContactCache3D*cache);
+bool ball_rigid3d_compound_contact_cache_bind(BallRigidCompoundContactCache3D*cache,const BallRigidCompoundContactSet3D*contacts,BallRigidCompoundCacheBinding3D bindings[BALL_RIGID_COMPOUND_3D_MAX_CONTACTS]);
+bool ball_rigid3d_compound_contact_cache_store(BallRigidCompoundContactCache3D*cache,uint64_t feature_key,double normal_impulse,double tangent_impulse);
+#endif

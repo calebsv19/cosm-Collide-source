@@ -1,0 +1,10 @@
+{
+  "schema": "procedural_object_recipe_v1",
+  "asset_id": "c1_l_bracket_v1",
+  "display_name": "C1 L Bracket Calibration",
+  "recipe_family": "polygon_extrusion",
+  "tags": ["project_owned", "watertight", "connected", "phase39a", "concave_collision"],
+  "recommended_first_material": "matte_calibration_blue",
+  "notes": "Phase 39A two-region exact L fixture.",
+  "geometry": {"thickness": 0.60, "outline": [[-1.0, -1.0], [1.0, -1.0], [1.0, -0.35], [-0.35, -0.35], [-0.35, 1.0], [-1.0, 1.0]]}
+}

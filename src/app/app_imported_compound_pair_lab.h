@@ -1,0 +1,6 @@
+#ifndef BALL_BOUNCE_APP_IMPORTED_COMPOUND_PAIR_LAB_H
+#define BALL_BOUNCE_APP_IMPORTED_COMPOUND_PAIR_LAB_H
+int run_imported_compound_pair_lab_app(const char* profile_name);
+int run_imported_compound_pair_lab_vulkan_self_test(void);
+int run_imported_compound_pair_lab_sdl_fallback_self_test(void);
+#endif

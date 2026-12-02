@@ -1,0 +1,37 @@
+{
+  "schema": "procedural_stl_generation_summary_v1",
+  "asset_id": "c5_open_end_wrench_v1",
+  "display_name": "C5 Open-End Wrench Calibration",
+  "recipe_family": "polygon_extrusion",
+  "stl_path": "curated/c5_open_end_wrench_v1/source/c5_open_end_wrench_v1.stl",
+  "recipe_path": "curated/c5_open_end_wrench_v1/recipe.json",
+  "summary_path": "curated/c5_open_end_wrench_v1/generation_summary.json",
+  "triangle_count": 76,
+  "bounds": {
+    "min": {
+      "x": -0.95,
+      "y": -0.34,
+      "z": -0.08
+    },
+    "max": {
+      "x": 0.9,
+      "y": 0.34,
+      "z": 0.08
+    },
+    "span": {
+      "x": 1.85,
+      "y": 0.68,
+      "z": 0.16
+    }
+  },
+  "file_size_bytes": 11884,
+  "sha256": "b6cd529603bec16accd3013705475f4f074f89d40ce63bee41864101667eafe2",
+  "tags": [
+    "project_owned",
+    "watertight",
+    "connected",
+    "phase39a",
+    "ceiling_case",
+    "open_end_wrench"
+  ]
+}

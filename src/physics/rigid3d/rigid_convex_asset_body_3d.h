@@ -1,0 +1,11 @@
+#ifndef BALL_RIGID_CONVEX_ASSET_BODY_3D_H
+#define BALL_RIGID_CONVEX_ASSET_BODY_3D_H
+#include "physics/collision3d/collision_convex_asset_principal_3d.h"
+#include "physics/collision3d/collision_gjk_3d.h"
+#include "physics/rigid3d/rigid_body_3d.h"
+typedef struct BallRigid3DConvexAssetBody { BallRigidBody3D body; const BallCollisionConvexAsset3D* principal_asset; } BallRigid3DConvexAssetBody;
+bool ball_rigid3d_convex_asset_body_init_dynamic(BallRigid3DConvexAssetBody*out,int id,const BallCollisionConvexAsset3D*asset,BallCollisionVec3 center,BallCollisionVec3 velocity,double mass,BallRigidBodyMaterial3D material);
+bool ball_rigid3d_convex_asset_body_init_static(BallRigid3DConvexAssetBody*out,int id,const BallCollisionConvexAsset3D*asset,BallCollisionVec3 center,BallCollisionQuat3D orientation,BallRigidBodyMaterial3D material);
+bool ball_rigid3d_convex_asset_body_validate(const BallRigid3DConvexAssetBody*body);
+bool ball_rigid3d_convex_asset_body_gjk_shape(const BallRigid3DConvexAssetBody*body,BallGjkShape3D*out_shape);
+#endif

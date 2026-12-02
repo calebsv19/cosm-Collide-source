@@ -1,0 +1,38 @@
+ball_collision_representation_artifact_v1
+manifest_sha256 209481c245f42b06275eb1160a35d34fd4523abc26b22a8a1428c3a21e4dd3e9
+calibration C0
+source c0_box_v1 ee123beedda982fd08995e31c138eeae1cef1ac34ad29aefd5351e10f90f7501
+role authored_reference
+status accepted
+capabilities 27
+identity 72a3fd1c31915523 c039a00000000001 72a3fd1c31915523
+hashes 72a3fd1c31915523 0f1c140ce1833e37
+compound c0_box_v1_authored_reference 1
+source_mass 0x1.ae147ae147adfp+0 0x1p+0 0x1.30c30c30c30c5p-1 0x1.ae147ae147adfp+0
+source_com 0x0p+0 0x1.30c30c30c30c5p-58 -0x1.30c30c30c30c5p-59
+source_inertia 0x1.8bf258bf258c1p-3 -0x0p+0 -0x0p+0 -0x0p+0 0x1.fc962fc962fcdp-2 0x1.17c57c57c57c7p-59 -0x0p+0 0x1.17c57c57c57c7p-59 0x1.740da740da744p-2
+frame_center 0x0p+0 0x1.30c30c30c30c5p-58 -0x1.30c30c30c30c5p-59
+frame_matrix 0x1p+0 0x0p+0 -0x0p+0 0x0p+0 0x0p+0 -0x1p+0 0x0p+0 0x1p+0 -0x0p+0
+frame_moments 0x1.8bf258bf258c1p-3 0x1.740da740da744p-2 0x1.fc962fc962fcdp-2
+part c0_box_v1_reference_region_00 c0_box_v1_reference_region_00 8 12 0x0p+0 0x1.30c30c30c30c5p-59 0x1.30c30c30c30c5p-58 0x1.6a09e667f3bcdp-1 -0x1.6a09e667f3bccp-1 0x0p+0 0x0p+0
+v -0x1p+0 -0x1.3333333333333p-2 -0x1.6666666666666p-1
+v -0x1p+0 -0x1.3333333333333p-2 0x1.6666666666666p-1
+v -0x1p+0 0x1.3333333333333p-2 -0x1.6666666666666p-1
+v -0x1p+0 0x1.3333333333333p-2 0x1.6666666666666p-1
+v 0x1p+0 -0x1.3333333333333p-2 -0x1.6666666666666p-1
+v 0x1p+0 -0x1.3333333333333p-2 0x1.6666666666666p-1
+v 0x1p+0 0x1.3333333333333p-2 -0x1.6666666666666p-1
+v 0x1p+0 0x1.3333333333333p-2 0x1.6666666666666p-1
+f 0 1 3
+f 0 2 4
+f 0 3 2
+f 0 4 1
+f 1 4 5
+f 1 5 7
+f 1 7 3
+f 2 3 7
+f 2 6 4
+f 2 7 6
+f 4 6 7
+f 4 7 5
+end

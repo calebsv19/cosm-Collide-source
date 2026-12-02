@@ -1,0 +1,35 @@
+#ifndef BALL_COLLISION_REPRESENTATION_INSTALLED_3D_H
+#define BALL_COLLISION_REPRESENTATION_INSTALLED_3D_H
+
+#include "physics/collision3d/collision_representation_artifact_3d.h"
+
+#define BALL_COLLISION_REPRESENTATION_INSTALLED_3D_SCHEMA "ball_collision_representation_installed_index_v1"
+#define BALL_COLLISION_REPRESENTATION_ACCEPTED_MANIFEST_SHA256 "209481c245f42b06275eb1160a35d34fd4523abc26b22a8a1428c3a21e4dd3e9"
+#define BALL_COLLISION_REPRESENTATION_ACCEPTED_INDEX_SHA256 "56ffa5cabdfdecc062c79e49cc00166787ba402eff2d8511172ea074b924ad51"
+#define BALL_COLLISION_REPRESENTATION_MANIFEST_ASSET_PATH "collision3d/compound_calibration_stl/evidence/representation_manifest_v1.json"
+#define BALL_COLLISION_REPRESENTATION_INSTALLED_INDEX_ASSET_PATH "collision3d/compound_calibration_stl/installed_consumer/representation_installed_index_v1.txt"
+
+typedef enum BallCollisionRepresentationInstalledFailure3D {
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_NONE = 0,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_INPUT,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_MISSING,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_MANIFEST_DIGEST,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_INDEX_DIGEST,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_INDEX_SCHEMA,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_RECORD,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_STATUS,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_CAPABILITY,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_ARTIFACT_DIGEST,
+    BALL_COLLISION_REPRESENTATION_INSTALLED_FAILURE_3D_ARTIFACT_BODY
+} BallCollisionRepresentationInstalledFailure3D;
+
+bool ball_collision_representation_installed_3d_load(
+    const char* asset_root,
+    const char* calibration_id,
+    const char* role_id,
+    BallCollisionRepresentationArtifact3D* output,
+    BallCollisionRepresentationInstalledFailure3D* failure);
+const char* ball_collision_representation_installed_failure_3d_name(
+    BallCollisionRepresentationInstalledFailure3D failure);
+
+#endif

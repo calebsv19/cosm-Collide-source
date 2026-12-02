@@ -1,0 +1,58 @@
+solid ball_bounce_low_poly_faceted_boulder_v1
+  facet normal 0.52315649 0.684127718 0.508209162
+    outer loop
+      vertex 0 0 0.7
+      vertex 0.68 0 0
+      vertex 0 0.52 0
+    endloop
+  endfacet
+  facet normal -0.52315649 0.684127718 0.508209162
+    outer loop
+      vertex 0 0 0.7
+      vertex 0 0.52 0
+      vertex -0.68 0 0
+    endloop
+  endfacet
+  facet normal -0.52315649 -0.684127718 0.508209162
+    outer loop
+      vertex 0 0 0.7
+      vertex -0.68 0 0
+      vertex 0 -0.52 0
+    endloop
+  endfacet
+  facet normal 0.52315649 -0.684127718 0.508209162
+    outer loop
+      vertex 0 0 0.7
+      vertex 0 -0.52 0
+      vertex 0.68 0 0
+    endloop
+  endfacet
+  facet normal 0.52315649 0.684127718 -0.508209162
+    outer loop
+      vertex 0 0 -0.7
+      vertex 0 0.52 0
+      vertex 0.68 0 0
+    endloop
+  endfacet
+  facet normal -0.52315649 0.684127718 -0.508209162
+    outer loop
+      vertex 0 0 -0.7
+      vertex -0.68 0 0
+      vertex 0 0.52 0
+    endloop
+  endfacet
+  facet normal -0.52315649 -0.684127718 -0.508209162
+    outer loop
+      vertex 0 0 -0.7
+      vertex 0 -0.52 0
+      vertex -0.68 0 0
+    endloop
+  endfacet
+  facet normal 0.52315649 -0.684127718 -0.508209162
+    outer loop
+      vertex 0 0 -0.7
+      vertex 0.68 0 0
+      vertex 0 -0.52 0
+    endloop
+  endfacet
+endsolid ball_bounce_low_poly_faceted_boulder_v1

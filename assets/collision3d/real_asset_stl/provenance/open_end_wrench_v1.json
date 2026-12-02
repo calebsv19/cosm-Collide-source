@@ -1,0 +1,23 @@
+{
+  "schema": "ball_bounce_collision_asset_provenance_v1",
+  "asset_id": "ball_bounce_open_end_wrench_v1",
+  "display_name": "Open-End Wrench V1",
+  "source_kind": "original_procedural_recipe",
+  "source_recipe": "tools/procedural_object_authoring/recipes/open_end_wrench_v1.json",
+  "curated_library_asset": "curated/open_end_wrench_v1",
+  "license": "LicenseRef-CodeWork-Project-Owned",
+  "third_party_geometry": false,
+  "source_sha256": "e46275fc920cac601f2da5fa0acd43683d28ec0a87182e3ebd411d5cff73d4dd",
+  "source_units": "meter",
+  "source_handedness": "right_handed",
+  "source_up_axis": "z",
+  "engine_up_axis": "y",
+  "engine_coordinate_conversion": "x_z_neg_y",
+  "source_to_asset_scale": 1.0,
+  "source_triangle_count": 76,
+  "source_bounds_m": {
+    "min": [-0.95, -0.34, -0.08],
+    "max": [0.90, 0.34, 0.08]
+  },
+  "repair_policy": "reject_only_no_automatic_repair"
+}

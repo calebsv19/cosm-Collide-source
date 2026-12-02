@@ -1,0 +1,59 @@
+#ifndef BALL_RIGID_COLLISION_SCENARIO_ACCEPTANCE_3D_H
+#define BALL_RIGID_COLLISION_SCENARIO_ACCEPTANCE_3D_H
+
+#include <stdbool.h>
+#include <stdint.h>
+
+typedef enum BallRigidCollisionScenarioAcceptanceStatus3D {
+    BALL_RIGID_COLLISION_SCENARIO_ACCEPTANCE_3D_NOT_RUN = 0,
+    BALL_RIGID_COLLISION_SCENARIO_ACCEPTANCE_3D_PASS,
+    BALL_RIGID_COLLISION_SCENARIO_ACCEPTANCE_3D_FAIL
+} BallRigidCollisionScenarioAcceptanceStatus3D;
+
+typedef enum BallRigidCollisionScenarioDefectRoute3D {
+    BALL_RIGID_COLLISION_SCENARIO_DEFECT_3D_NONE = 0,
+    BALL_RIGID_COLLISION_SCENARIO_DEFECT_3D_PRESET_AUTHORING,
+    BALL_RIGID_COLLISION_SCENARIO_DEFECT_3D_REPRESENTATION_COMPILER,
+    BALL_RIGID_COLLISION_SCENARIO_DEFECT_3D_SOLVER_CONTACT,
+    BALL_RIGID_COLLISION_SCENARIO_DEFECT_3D_RENDERER_PRESENTATION
+} BallRigidCollisionScenarioDefectRoute3D;
+
+typedef enum BallRigidCollisionScenarioCheck3D {
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_MANIFEST = 1u << 0,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_DESCRIPTOR = 1u << 1,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_INITIAL_STATE = 1u << 2,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_EXPECTED_TRACE = 1u << 3,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_DEPTH_BOUNDS = 1u << 4,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_SWAP_INVARIANCE = 1u << 5,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_TRANSLATION_INVARIANCE = 1u << 6,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_IMPULSE_BOUNDS = 1u << 7,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_CORRECTION_BOUNDS = 1u << 8,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_ENERGY_BOUNDS = 1u << 9,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_POSTCONDITION = 1u << 10,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_ANGULAR_RESPONSE = 1u << 11,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_NO_EARLY_FLOOR = 1u << 12,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_SEAM_TRANSITION = 1u << 13,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_CAVITY_PASSAGE = 1u << 14,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_PAIR_MOMENTUM = 1u << 15,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_SUPPORT_SETTLEMENT = 1u << 16,
+    BALL_RIGID_COLLISION_SCENARIO_CHECK_3D_SLEEP_HOLD = 1u << 17
+} BallRigidCollisionScenarioCheck3D;
+
+typedef struct BallRigidCollisionScenarioAcceptance3D {
+    BallRigidCollisionScenarioAcceptanceStatus3D status;
+    BallRigidCollisionScenarioDefectRoute3D defect_route;
+    uint32_t required_checks;
+    uint32_t passed_checks;
+} BallRigidCollisionScenarioAcceptance3D;
+
+BallRigidCollisionScenarioDefectRoute3D
+ball_rigid_collision_scenario_defect_route_3d(
+    bool initial_state_valid,
+    bool authored_reference_passed,
+    bool compiler_output_passed,
+    bool physics_evidence_passed,
+    bool installed_visual_passed);
+bool ball_rigid_collision_scenario_acceptance_3d_finalize(
+    BallRigidCollisionScenarioAcceptance3D* acceptance);
+
+#endif
