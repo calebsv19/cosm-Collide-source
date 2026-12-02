@@ -46,6 +46,9 @@ compatibility header. Build products go under `build/working`.
 make run-headless-smoke
 ```
 
+To inspect the included box mesh and read back a saved run, follow the
+[collision quick start](docs/collision_quick_start.md).
+
 Run the viewer from the source directory so it can resolve its bundled
 demonstration assets. Use `BALL_BOUNCE_SIM_RUNTIME_ROOT` to select a separate
 directory for saved scenes and random-world reports.
